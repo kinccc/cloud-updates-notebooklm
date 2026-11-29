@@ -1,3 +1,19 @@
+# ☁️ Cloud Updates — 2026-11-29 16:01 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters](https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/)** — Fri, 27 Nov 2026 22:30:00 GMT
+  <p>Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an Influx...
+- **[Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/)** — Fri, 27 Nov 2026 21:03:00 GMT
+  <p>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that ...
+- **[Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available)** — Fri, 27 Nov 2026 19:00:00 GMT
+  <p><a href="https://aws.amazon.com/neptune/">Amazon Neptune</a> now supports Neptune Graph Sessions, a compute mode designed for agents that scales me...
+
+
 # ☁️ Cloud Updates — 2026-11-28 15:58 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -939,33 +955,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[See who has access to your Gmail inbox in 2 minutes.](https://blog.google/innovation-and-ai/technology/safety-security/google-security-checkup/)** — Fri, 30 Oct 2026 16:00:00 +0000
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Security-Checkup-Thumbnail_Phon.max-600x600.format-webp.webp" />Run a quick ...
-
-
-# ☁️ Cloud Updates — 2026-10-30 13:52 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How BMW Group accelerated connected vehicle workloads on AWS Graviton](https://aws.amazon.com/blogs/architecture/how-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton/)** — Thu, 29 Oct 2026 20:11:14 +0000
-  Learn how BMW Group migrated its connected vehicle platform from x86 to AWS Graviton. Using Karpenter, multi-architecture container builds, and Gravit...
-- **[How boAt delivers personalized fitness coaching with Amazon Bedrock](https://aws.amazon.com/blogs/architecture/how-boat-delivers-personalized-fitness-coaching-with-amazon-bedrock/)** — Thu, 29 Oct 2026 18:16:38 +0000
-  Learn how boAt built its AI Coach feature on Amazon Bedrock and AWS Lambda to deliver personalized, real-time fitness coaching to millions of smartwat...
-
-## GCP Updates
-
-- **[New Gemini courses for financial services and legal teams](https://cloud.google.com/blog/topics/training-certifications/new-gemini-courses-for-financial-services-and-legal-teams/)** — Fri, 30 Oct 2026 13:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Today Google Skills is sharing new, industry-specific video learning ...
-- **[Cloud CISO Perspectives: Introducing new $250,000 tier for Google Cloud VRP (Q&A)](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-introducing-new-tier-for-google-cloud-vrp/)** — Thu, 29 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Welcome to the second Cloud CISO Perspectives for October 2026. Today...
-- **[Querying Databricks Apache Iceberg Tables with the borderless Lakehouse](https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse/)** — Thu, 29 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p style="text-align: justify;"><span style="vertical-align: baseline;">Enterprise organizations often leverage ...
-- **[Grounding agents in one context graph connecting semantic models you already trust](https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog/)** — Thu, 29 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Picture the scene: Before an executive business review, your VP of Sa...
-
-## IBM Cloud Updates
-
-- **[How Zurich is shaping the future of algorithms, 70 years in](https://research.ibm.com/blog/celebrating-70-years-ibm-research-europe?utm_medium=rss&utm_source=rss)** — Thu, 29 Oct 2026 14:15:00 GMT
-  As IBM's Zurich Lab turns 70, director Alessandro Curioni speaks about the celebrations, his work on Algorithms & Applications, and his vision for the...
