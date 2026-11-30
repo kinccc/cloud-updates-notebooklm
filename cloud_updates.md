@@ -1,3 +1,30 @@
+# ☁️ Cloud Updates — 2026-11-30 19:58 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)** — Mon, 30 Nov 2026 18:55:54 +0000
+  In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMake...
+
+## Azure Updates
+
+- **[Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)** — Mon, 30 Nov 2026 17:00:54 +0000
+  <p>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A contro...
+
+## GCP Updates
+
+- **[Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/)** — Mon, 30 Nov 2026 19:25:53 +0000
+  Climate & Sustainability
+
+## IBM Cloud Updates
+
+- **[New Granite models help agents put documents to work](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 15:00:00 GMT
+  Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page...
+
+
 # ☁️ Cloud Updates — 2026-11-29 16:01 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -931,27 +958,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Google is supporting water resilience in Chile.](https://blog.google/company-news/outreach-and-initiatives/sustainability/water-resilience-chile/)** — Wed, 30 Sep 2026 18:34:00 +0000
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/WaterChile_socialshare.max-600x600.format-webp.webp" />Google is investing $...
-
-
-# ☁️ Cloud Updates — 2026-10-31 13:21 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Experience, Exploration, Execution: The Three Channels Reshaping Retail](https://aws.amazon.com/blogs/enterprise-strategy/experience-exploration-execution-the-three-channels-reshaping-retail/)** — Thu, 28 May 2026 21:57:36 +0000
-  Your next million customers might never walk into a store, never scroll a product page, and never click “Add to Cart.” They are AI agents, software th...
-
-## Azure Updates
-
-- **[From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence](https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/)** — Fri, 30 Oct 2026 13:05:28 +0000
-  <p>Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise da...
-- **[Microsoft Research Focus – Edition #97](https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/)** — Thu, 29 Oct 2026 19:19:16 +0000
-  <p>Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing codin...
-
-## GCP Updates
-
-- **[See who has access to your Gmail inbox in 2 minutes.](https://blog.google/innovation-and-ai/technology/safety-security/google-security-checkup/)** — Fri, 30 Oct 2026 16:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Security-Checkup-Thumbnail_Phon.max-600x600.format-webp.webp" />Run a quick ...
