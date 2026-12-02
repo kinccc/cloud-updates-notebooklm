@@ -1,3 +1,51 @@
+# ☁️ Cloud Updates — 2026-12-02 04:01 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Experience, Exploration, Execution: The Three Channels Reshaping Retail](https://aws.amazon.com/blogs/enterprise-strategy/experience-exploration-execution-the-three-channels-reshaping-retail/)** — Thu, 28 May 2026 21:57:36 +0000
+  Your next million customers might never walk into a store, never scroll a product page, and never click “Add to Cart.” They are AI agents, software th...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central](https://azure.microsoft.com/updates?id=582081)** — Tue, 01 Dec 2026 17:26:20 Z
+  Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-count...
+- **[[In preview] Public Preview: PITR Immutability](https://azure.microsoft.com/updates?id=582185)** — Mon, 30 Nov 2026 22:16:45 Z
+  PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modifie...
+- **[[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale](https://azure.microsoft.com/updates?id=582195)** — Mon, 30 Nov 2026 21:03:47 Z
+  Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migratio...
+- **[[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL](https://azure.microsoft.com/updates?id=582067)** — Mon, 30 Nov 2026 19:59:11 Z
+  Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for t...
+- **[[In preview] Public Preview: IPv6 support for Azure Storage](https://azure.microsoft.com/updates?id=582247)** — Mon, 30 Nov 2026 19:57:41 Z
+  Azure
+Storage now supports IPv6 in public preview in all public Azure regions. You
+can publish dedicated IPv6 endpoints for your storage accounts, so
+...
+
+## GCP Updates
+
+- **[Google Cloud Next 2027 registration is officially open](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/)** — Tue, 01 Dec 2026 18:30:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Google Cloud Next is heading back to Mandalay Bay Convention Center o...
+- **[Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/)** — Tue, 01 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">You can now build an end-to-end retrieval-augmented generation and do...
+- **[From borderless data to borderless context: context engineering for cross-cloud agents](https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/)** — Tue, 01 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In our previous post, </span><a href="https://cloud.google.com/blog/p...
+- **[Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/)** — Tue, 01 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Since we </span><a href="https://cloud.google.com/blog/products/data-...
+- **[Customers cite 319% ROI with Gemini in Google Security Operations](https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/)** — Tue, 01 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">The most time-consuming part of a security investigation usually happ...
+
+## IBM Cloud Updates
+
+- **[What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss)** — Tue, 01 Dec 2026 06:00:00 GMT
+  New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.
+- **[Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 23:00:00 GMT
+  
+
+
 # ☁️ Cloud Updates — 2026-11-30 19:58 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -875,86 +923,3 @@ allowing customers and partners to plan migrations of Dell PowerScal...
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When database engineers hear “database migration", they typically thi...
 - **[What Google Cloud announced in AI this month](https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month/)** — Mon, 02 Nov 2026 16:00:00 +0000
   <div class="block-paragraph"><p><b><i>Editor’s note</i></b><i>: Want to keep up with the latest from Google Cloud? Check back here for a monthly recap...
-
-
-# ☁️ Cloud Updates — 2026-11-02 16:51 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Amazon Bedrock expands API support and introduces Cross-Region Inferencing for OpenAI models in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-openai-runtime-govcloud/)** — Fri, 30 Oct 2026 20:43:00 GMT
-  <p>Amazon Bedrock now supports the OpenAI GPT-5.6 models (Terra and Luna) on the bedrock-runtime endpoint, with support for the Responses, Converse, a...
-- **[Web Search now available on Kiro in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/10/kiro-web-search-aws-govcloud-us/)** — Fri, 30 Oct 2026 19:40:00 GMT
-  <p>Kiro web search gives the agent real-time access to current information on the internet, so its answers draw on up-to-date search results and page ...
-- **[Amazon Connect Customer automatically saves in-progress emails as drafts](https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-connect-email-draft-save/)** — Fri, 30 Oct 2026 19:30:00 GMT
-  <p>Amazon Connect Customer automatically saves in-progress emails as drafts, helping agents resume work without losing progress when connectivity is i...
-- **[Daybreak Red from OpenAI now available to eligible customers on Amazon Bedrock in AWS GovCloud (US-East)](https://aws.amazon.com/about-aws/whats-new/2026/10/openai-daybreak-red-govcloud-east/)** — Fri, 30 Oct 2026 18:20:00 GMT
-  <p>Security teams need powerful tools to find vulnerabilities, test exploits, and build defenses. Daybreak Red from OpenAI is now available to eligibl...
-- **[Amazon CloudFront now provides viewer ISP and post-quantum TLS details](https://aws.amazon.com/about-aws/whats-new/2026/10/cloudfront-viewer-isp-post-quantum-visbility/)** — Fri, 30 Oct 2026 18:15:00 GMT
-  <p>Amazon CloudFront can now forward two new optional headers to your origin. The CloudFront-Viewer-ISP header contains the name of the viewer's inter...
-
-## Azure Updates
-
-- **[[In preview] Public Preview: Support database-level managed identity (including FIC) in Create Database Scoped Credential T-SQL](https://azure.microsoft.com/updates?id=577491)** — Fri, 30 Oct 2026 17:16:27 Z
-  With database-level managed identity in Azure SQL Database, you can use a user-assigned managed identity for each database to query files in Azure Blo...
-- **[[Launched] Generally Available: Large OS Disk Encryption for Azure Confidential VM migrations](https://azure.microsoft.com/updates?id=578850)** — Thu, 29 Oct 2026 21:19:52 Z
-  Large OS Disk Encryption (LOSDE) is now generally available for Azure Confidential VM migration scenarios. Organizations can move larger, production-s...
-- **[[Launched] Generally Available: HTTP DDoS ruleset for Azure Front Door Premium WAF](https://azure.microsoft.com/updates?id=578681)** — Thu, 29 Oct 2026 17:09:49 Z
-  Announcing the general
-availability of the HTTP DDoS ruleset for Azure Web Application Firewall (WAF)
-on Azure Front Door Premium. HTTP-layer DDoS att...
-- **[[Launched] Generally Available: Azure MCP Server 3.0](https://azure.microsoft.com/updates?id=578662)** — Thu, 29 Oct 2026 17:04:58 Z
-  Azure MCP Server 3.0 is now generally available, expanding how AI agents and developer tools interact with Azure through the open Model Context Protoc...
-- **[Announcing: Migrate Azure Container Apps logging destination from Log Analytics to Azure Monitor](https://azure.microsoft.com/updates?id=577689)** — Wed, 28 Oct 2026 17:52:51 Z
-  The Log Analytics logging destination for Azure Container Apps is now a legacy logging option. Existing environments configured with the Log Analytics...
-
-## GCP Updates
-
-- **[The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/)** — Mon, 02 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Written by: </span><span>Christopher Romano, Codi Starks, Garrett Mah...
-- **[Shutting the Door on the XCPE Botnet](https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/)** — Mon, 02 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><h3><span style="vertical-align: baseline;">Introduction</span><strong style="vertical-align: baseline;"> </stro...
-- **[What’s new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/)** — Fri, 30 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph"><p>Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest upd...
-- **[What’s new in AI infrastructure and orchestration in October](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/)** — Fri, 30 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">The Google Cloud AI Infrastructure team had another busy month in Oct...
-- **[When the Kubernetes API went silent: A three-layer networking mystery](https://cloud.google.com/blog/products/networking/the-three-layer-gke-network-mystery/)** — Fri, 30 Oct 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Every support engineer has a case that stays with them. The one that ...
-
-## IBM Cloud Updates
-
-- **[Ponder This Challenge - November 2026 - The SumSum](https://research.ibm.com/blog/ponder-this-november-2026?utm_medium=rss&utm_source=rss)** — Sat, 31 Oct 2026 23:00:00 GMT
-  
-
-
-# ☁️ Cloud Updates — 2026-11-01 14:03 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Managing Amazon Bedrock costs end to end: A playbook for FinOps and platform teams](https://aws.amazon.com/blogs/machine-learning/managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-and-platform-teams/)** — Fri, 30 Oct 2026 22:42:24 +0000
-  This post presents a five-stage operating model for managing Amazon Bedrock cost: attribute every dollar to an owner, make every request observable, e...
-- **[Preview web apps live as your coding agent builds them with Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime/)** — Fri, 30 Oct 2026 21:40:03 +0000
-  Amazon Bedrock AgentCore Session endpoints give each runtime session an authenticated URL that forwards any HTTP method, path, and WebSocket connectio...
-- **[How Worldwide Express automated freight exceptions with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock/)** — Fri, 30 Oct 2026 17:32:20 +0000
-  Worldwide Express automated its less-than-truckload freight billing-exception process with a multi-agent solution built on Amazon Bedrock. Six months ...
-- **[Configure the ChatGPT desktop app with Amazon Bedrock in AWS GovCloud (US)](https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us/)** — Fri, 30 Oct 2026 17:27:45 +0000
-  The ChatGPT desktop app is now available on Amazon Bedrock in AWS GovCloud (US). This post walks through a controlled local deployment that routes mod...
-- **[How the UK Amazon Quick User Group grew in 2026](https://aws.amazon.com/blogs/machine-learning/how-the-uk-amazon-quick-user-group-grew-in-2026/)** — Thu, 29 Oct 2026 20:16:40 +0000
-  The UK Amazon Quick User Group's 2026 roundup: three quarterly meetups, 150+ attendees, and customer stories from Arriva, Carsa, and Propulse Lab on u...
-
-## Azure Updates
-
-- **[Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance](https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/)** — Thu, 29 Oct 2026 16:00:00 +0000
-  <p>Security, compliance, and operations teams can use this hardware-originated evidence for monitoring, compliance reporting, and forensic investigati...
-
-## GCP Updates
-
-- **[Google is supporting water resilience in Chile.](https://blog.google/company-news/outreach-and-initiatives/sustainability/water-resilience-chile/)** — Wed, 30 Sep 2026 18:34:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/WaterChile_socialshare.max-600x600.format-webp.webp" />Google is investing $...
