@@ -1,3 +1,50 @@
+# ☁️ Cloud Updates — 2026-12-03 08:43 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)** — Wed, 02 Dec 2026 16:00:00 GMT
+  <p>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before the...
+- **[Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)** — Wed, 02 Dec 2026 16:00:00 GMT
+  <p>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database c...
+- **[Simplify your network operations with AWS Ops Agent for networking, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/)** — Wed, 02 Dec 2026 12:00:00 GMT
+  <p>Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connect...
+- **[AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/)** — Wed, 02 Dec 2026 08:24:00 GMT
+  <p>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams...
+- **[Announcing database cluster groups for Amazon Aurora MySQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/)** — Wed, 02 Dec 2026 08:00:00 GMT
+  <p>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a gro...
+
+## Azure Updates
+
+- **[[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance](https://azure.microsoft.com/updates?id=582395)** — Wed, 02 Dec 2026 17:19:07 Z
+  Shared capacity
+for Azure Virtual Network routing appliance is now available in public
+preview, enabling customers to share provisioned network bandwi...
+
+## GCP Updates
+
+- **[Built for enterprise reliability: Inside Google's self-healing global network for the AI era](https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p style="text-align: justify;"><span style="vertical-align: baseline;">At Google, we like to describe our netwo...
+- **[How Google Cloud uses AI to diagnose and repair data center hardware faster](https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Google is expanding its machine learning (ML) compute fleet at a hist...
+- **[Announcing Conversational Analytics for Bigtable and Firestore](https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Modern AI workflows demand instant access to operational data. Earlie...
+- **[How Confidential Agents can help you achieve continuous compliance](https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Agents can help turn compliance regulation reviews and background che...
+- **[How Google Cloud partners build live Gemini demos in under 15 minutes](https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Technology evaluations are changing. With the speed at which AI can d...
+
+## IBM Cloud Updates
+
+- **[First light brings High NA EUV research to Albany](https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany?utm_medium=rss&utm_source=rss)** — Wed, 02 Dec 2026 13:00:00 GMT
+  The next generation of semiconductor lithography has reached a major milestone in Albany.
+- **[Writing quantum code with generative AI](https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss)** — Wed, 02 Dec 2026 05:00:00 GMT
+  How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.
+
+
 # ☁️ Cloud Updates — 2026-12-02 04:01 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -881,45 +928,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">The syndicated loan and private credit markets, both critical compone...
 - **[Leading in the agentic era: How to put people first as you adopt AI agents](https://cloud.google.com/blog/topics/consulting/lessons-for-adopting-ai-agents/)** — Tue, 03 Nov 2026 17:00:00 +0000
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Over the past few years, our Google Cloud Consulting team has partner...
-
-
-# ☁️ Cloud Updates — 2026-11-03 14:52 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How to run a DR readiness engagement](https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/)** — Mon, 02 Nov 2026 17:26:49 +0000
-  This final post turns the DR framework into a repeatable engagement: a five-step sequence from kickoff and gap assessment through progressive validati...
-- **[Validating your DR commitment: From controlled test to real-world readiness](https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/)** — Mon, 02 Nov 2026 17:26:33 +0000
-  After you define your DR targets, testing tells you whether they hold. This post walks through a four-level progressive validation model (tabletop, pl...
-- **[Three business decisions that define your DR success](https://aws.amazon.com/blogs/architecture/three-business-decisions-that-define-your-dr-success/)** — Mon, 02 Nov 2026 17:26:26 +0000
-  A disaster recovery strategy is only as strong as the business decisions behind it. Before you choose an architecture pattern, three decisions shape w...
-- **[Automating the full AWS DRS agent lifecycle: Install, heal, and offboard](https://aws.amazon.com/blogs/architecture/automating-the-full-aws-drs-agent-lifecycle-install-heal-and-offboard/)** — Mon, 02 Nov 2026 17:21:29 +0000
-  Keeping a large Amazon EC2 fleet continuously recoverable with AWS Elastic Disaster Recovery is a lifecycle challenge. This post shows how to automate...
-
-## Azure Updates
-
-- **[[In preview] Public Preview: On-prem NAS share discovery and assessment are now available using Azure Migrate](https://azure.microsoft.com/updates?id=577975)** — Mon, 02 Nov 2026 19:37:11 Z
-  Azure
-Migrate now supports discovery and assessment for network-attached storage,
-allowing customers and partners to plan migrations of Dell PowerScal...
-- **[Retirement: OT security in Microsoft Defender for IoT](https://azure.microsoft.com/updates?id=576255)** — Mon, 02 Nov 2026 19:22:28 Z
-  This is the formal notice that Microsoft plans to deprecate the operational technology (OT) security component of Microsoft Defender for IoT. The serv...
-- **[[Launched] Generally Available: Change from virtual network integration to a private endpoint capable network configuration in Azure Database for PostgreSQL flexible server](https://azure.microsoft.com/updates?id=574541)** — Mon, 02 Nov 2026 19:20:33 Z
-  You now have greater flexibility in network design for Azure Database for PostgreSQL Flexible Server workloads. Now you can change existing VNet-integ...
-- **[Retirement: Azure Fluid Relay](https://azure.microsoft.com/updates?id=570498)** — Mon, 02 Nov 2026 19:01:41 Z
-  On February 2, 2027, we will retire Azure Fluid Relay. After this date, Azure Fluid Relay will reach end of availability, and workloads that continue ...
-- **[[Launched] Generally Available: Azure Storage Actions adds automatic task updates, execution controls, and case-sensitive matching](https://azure.microsoft.com/updates?id=578628)** — Mon, 02 Nov 2026 18:34:01 Z
-  Azure Storage Actions is introducing three enhancements to simplify task management and give you more control over automated data operations across Az...
-
-## GCP Updates
-
-- **[Google Cloud Developer plugin now available in Antigravity Marketplace](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-developer-plugin-now-available-in-antigravity-marketplace/)** — Mon, 02 Nov 2026 18:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Building cloud solutions with autonomous AI agents should feel fast, ...
-- **[Beyond Migration: Using Database Migration Service for disk shrinking](https://cloud.google.com/blog/products/databases/use-dms-to-shrink-cloud-sql-for-sql-server-disk/)** — Mon, 02 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When database engineers hear “database migration", they typically thi...
-- **[What Google Cloud announced in AI this month](https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month/)** — Mon, 02 Nov 2026 16:00:00 +0000
-  <div class="block-paragraph"><p><b><i>Editor’s note</i></b><i>: Want to keep up with the latest from Google Cloud? Check back here for a monthly recap...
