@@ -1,3 +1,25 @@
+# ☁️ Cloud Updates — 2026-12-04 15:41 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/)** — Wed, 02 Dec 2026 20:00:00 GMT
+  <p>AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow ...
+
+## Azure Updates
+
+- **[From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/)** — Wed, 02 Dec 2026 17:00:00 +0000
+  <p>Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue...
+
+## GCP Updates
+
+- **[Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)** — Thu, 03 Dec 2026 17:11:00 +0000
+  Generative AI
+
+
 # ☁️ Cloud Updates — 2026-12-03 08:43 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -890,41 +912,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   A breakthrough in self-calibration technology is revitalizing an old form of navigation.
 - **[ORNL, IBM, AMD launch co-design platform for QEC](https://research.ibm.com/blog/ornl-amd-error-correction-co-design-platform?utm_medium=rss&utm_source=rss)** — Thu, 05 Nov 2026 13:00:00 GMT
   The U.S. DOE’s Quantum Science Center at Oak Ridge National Lab is leading the integration of IBM quantum hardware with ORNL HPC clusters, powered by ...
-
-
-# ☁️ Cloud Updates — 2026-11-04 15:08 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Bring structured and unstructured data together with Amazon Quick](https://aws.amazon.com/blogs/machine-learning/bring-structured-and-unstructured-data-together-with-amazon-quick/)** — Tue, 03 Nov 2026 16:49:29 +0000
-  Amazon Quick brings structured and unstructured data together in one experience. In this post, you connect Amazon S3 as a knowledge base, enrich a dat...
-- **[ServiceNow on-behalf-of token exchange with Bedrock AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/servicenow-on-behalf-of-token-exchange-with-bedrock-agentcore-gateway/)** — Tue, 03 Nov 2026 16:47:40 +0000
-  Learn how to configure Amazon Bedrock AgentCore Gateway for an on-behalf-of (OBO) token exchange with Microsoft Entra ID, so an AI agent can call the ...
-- **[How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Search](https://aws.amazon.com/blogs/machine-learning/how-gen-digital-built-norton-revamps-ai-curated-news-engine-with-amazon-bedrock-agentcore-web-search/)** — Tue, 03 Nov 2026 16:43:20 +0000
-  Gen Digital built Norton Revamp, a generative AI-powered professional reputation management platform, with an AI-curated News Engine grounded by Web S...
-- **[Build a semantic layer for agentic AI with EDB Postgres AI and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-with-edb-postgres-ai-and-amazon-bedrock-agentcore/)** — Tue, 03 Nov 2026 16:41:13 +0000
-  Learn how to build a governed semantic layer for agentic AI inside EDB Postgres AI and query it from a Strands Agents agent on Amazon Bedrock AgentCor...
-- **[Building ultra-low-latency voice AI applications on AWS](https://aws.amazon.com/blogs/machine-learning/building-ultra-low-latency-voice-ai-applications-on-aws/)** — Tue, 03 Nov 2026 16:40:54 +0000
-  Learn how Cartesia, an AWS Partner, uses purpose-built State Space Models and AWS infrastructure to deliver sub-100ms text-to-speech and speech-to-tex...
-
-## Azure Updates
-
-- **[Learn the rules: The hacker mindset](https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/)** — Tue, 03 Nov 2026 17:14:38 +0000
-  <p>Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership...
-
-## GCP Updates
-
-- **[New capabilities to power agents at scale with Google's Agentic Data Cloud](https://cloud.google.com/blog/products/databases/whats-new-across-googles-agentic-data-cloud/)** — Wed, 04 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Not long ago, we were entering the agentic era; today, organizations ...
-- **[AlloyDB Express: Instant, scale-to-zero PostgreSQL for developers and coding agents](https://cloud.google.com/blog/products/databases/introducing-alloydb-express-for-rapid-testing-and-prototyping/)** — Wed, 04 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Databases have struggled to keep up with the speed of AI-enabled soft...
-- **[Unify operational and Lakehouse data with direct Iceberg access in AlloyDB for PostgreSQL](https://cloud.google.com/blog/products/databases/direct-iceberg-access-in-alloydb/)** — Wed, 04 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">To make good business decisions, you need two kinds of data: the live...
-- **[How Nammu21 automates syndicated loans on Google Cloud Universal Ledger](https://cloud.google.com/blog/topics/financial-services/how-nammu21-automates-syndicated-loans-on-google-cloud-universal-ledger/)** — Tue, 03 Nov 2026 18:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">The syndicated loan and private credit markets, both critical compone...
-- **[Leading in the agentic era: How to put people first as you adopt AI agents](https://cloud.google.com/blog/topics/consulting/lessons-for-adopting-ai-agents/)** — Tue, 03 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Over the past few years, our Google Cloud Consulting team has partner...
