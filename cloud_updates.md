@@ -1,3 +1,36 @@
+# ☁️ Cloud Updates — 2026-12-05 16:07 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Monitor AWS Quick and Kiro usage and adoption across your organization](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)** — Fri, 04 Dec 2026 15:47:36 +0000
+  AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the fo...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Configure server information exposure in Azure Application Gateway](https://azure.microsoft.com/updates?id=582734)** — Thu, 03 Dec 2026 19:21:32 Z
+  Azure Application Gateway now
+lets you disable gateway-identifying information in the Server HTTP response
+header and default error pages. This capabi...
+- **[[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline](https://azure.microsoft.com/updates?id=582683)** — Thu, 03 Dec 2026 17:00:34 Z
+  Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a com...
+
+## GCP Updates
+
+- **[Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)** — Fri, 04 Dec 2026 16:05:12 +0000
+  General Science
+
+## IBM Cloud Updates
+
+- **[A lightweight way to steer AI models carries a hidden cost](https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss)** — Fri, 04 Dec 2026 18:15:00 GMT
+  Activation steering can improve AI models without retraining, but those gains make models more vulnerable to jailbreaks.
+- **[IBM is open sourcing CoFrNets](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss)** — Fri, 04 Dec 2026 17:00:00 GMT
+  Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.
+
+
 # ☁️ Cloud Updates — 2026-12-04 15:41 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -872,43 +905,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Generate longer AI videos with Omni 1.2 Flash in Google Vids at no cost.](https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/)** — Thu, 05 Nov 2026 20:00:00 +0000
   Omni 1.2 Flash in Google Vids
-
-
-# ☁️ Cloud Updates — 2026-11-05 15:12 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Use decision models with Amazon Bedrock AgentCore Evaluations](https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/)** — Wed, 04 Nov 2026 18:46:36 +0000
-  Some agent-evaluation questions are narrow and repeatable, and decision models answer exactly that kind of question. This post shows how to connect tw...
-- **[Smart Approvals in Amazon Quick: Human oversight where it matters](https://aws.amazon.com/blogs/machine-learning/smart-approvals-in-amazon-quick-human-oversight-where-it-matters/)** — Wed, 04 Nov 2026 16:33:03 +0000
-  Smart Approvals in Amazon Quick reviews eligible agent actions within your existing controls, reducing unnecessary approval prompts while keeping cons...
-- **[Four layers of context engineering for production AI agents: How Deep Insight applies them in working code](https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/)** — Wed, 04 Nov 2026 16:30:40 +0000
-  In production AI agents, context management is the real bottleneck. This post presents a four-layer context engineering framework (architecture, promp...
-- **[How Indegene is modernizing and scaling enterprise data quality in life sciences](https://aws.amazon.com/blogs/machine-learning/how-indegene-is-modernizing-and-scaling-enterprise-data-quality-in-life-sciences/)** — Wed, 04 Nov 2026 16:25:57 +0000
-  This post explores how Indegene built a production-grade, LLM-powered Data Quality Agent in its NEXT Unified Data Platform on AWS. The agent generates...
-- **[How U Mobile built agentic telco operations with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore/)** — Wed, 04 Nov 2026 16:23:33 +0000
-  U Mobile, Malaysia's newest 5G network provider, built AiDaH, an agentic AI operations platform on Amazon Bedrock AgentCore that moves beyond AI assis...
-
-## Azure Updates
-
-- **[Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads](https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/)** — Wed, 04 Nov 2026 16:00:00 +0000
-  <p>Azure Failure Prediction and Detection (AFPD) helps reduce interruptions by predicting hardware failures, moving eligible workloads, and notifying ...
-- **[The Platform Behind the Next AI Breakthrough](https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/)** — Mon, 02 Nov 2026 20:52:22 +0000
-  <p>The next frontier of AI is coming into focus as agents take on longer, more strategic work.</p>
-<p>The post <a href="https://www.wired.com/sponsore...
-
-## GCP Updates
-
-- **[Agile Deliberation: How AI helps humans define the gray areas](https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/)** — Wed, 04 Nov 2026 18:07:05 +0000
-  Data Mining & Modeling
-
-## IBM Cloud Updates
-
-- **[How MEMS inertial sensors can rival GPS](https://research.ibm.com/blog/how-mems-inertial-sensors-can-rival-gps?utm_medium=rss&utm_source=rss)** — Thu, 05 Nov 2026 13:00:00 GMT
-  A breakthrough in self-calibration technology is revitalizing an old form of navigation.
-- **[ORNL, IBM, AMD launch co-design platform for QEC](https://research.ibm.com/blog/ornl-amd-error-correction-co-design-platform?utm_medium=rss&utm_source=rss)** — Thu, 05 Nov 2026 13:00:00 GMT
-  The U.S. DOE’s Quantum Science Center at Oak Ridge National Lab is leading the integration of IBM quantum hardware with ORNL HPC clusters, powered by ...
