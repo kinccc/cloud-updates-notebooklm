@@ -1,3 +1,30 @@
+# ☁️ Cloud Updates — 2026-12-06 16:10 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/)** — Fri, 04 Dec 2026 22:55:00 GMT
+  <p>Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, o...
+- **[GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/)** — Fri, 04 Dec 2026 21:43:00 GMT
+  <p>Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games,...
+
+## GCP Updates
+
+- **[What’s new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/)** — Fri, 04 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph"><p>Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest upd...
+- **[Add a knowledge and context layer to Gemini with the Neo4j Agent](https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/)** — Fri, 04 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">With </span><a href="https://cloud.google.com/ai"><span style="text-d...
+- **[A guide to improve your brand safety](https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/)** — Fri, 04 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As part of Google Cloud's forward deployed engineering (FDE) team, we...
+- **[How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference](https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/)** — Fri, 04 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As enterprise AI usage evolves from isolated model experiments to mas...
+- **[Modernizing cross-border payment settlement with Google Cloud Universal Ledger](https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/)** — Fri, 04 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As one of the Middle East’s leaders in crafting cryptocurrency policy...
+
+
 # ☁️ Cloud Updates — 2026-12-05 16:07 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -881,27 +908,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Chicago’s bid to lead the country in quantum computing](https://research.ibm.com/blog/chicago-quantum-computer?utm_medium=rss&utm_source=rss)** — Fri, 06 Nov 2026 05:00:00 GMT
   New IBM Quantum System Two supports Illinois’ place at the center of the American quantum computing industry.
-
-
-# ☁️ Cloud Updates — 2026-11-06 14:48 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How OrderServ achieved up to 64% cost savings with multi-tenant ECS](https://aws.amazon.com/blogs/architecture/how-orderserv-achieved-up-to-64-cost-savings-with-multi-tenant-ecs/)** — Fri, 06 Nov 2026 00:09:41 +0000
-  See how Cognizant and AWS Professional Services transformed the OrderServ food-ordering platform into a multi-tenant SaaS offering on shared Amazon EC...
-- **[How TUI scales threat modeling for 100+ teams with Amazon Bedrock](https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/)** — Thu, 05 Nov 2026 18:45:07 +0000
-  Learn how TUI, the world's leading tourism group, built an AI-powered threat modeling system on Amazon Bedrock and Amazon Bedrock AgentCore to scale s...
-
-## Azure Updates
-
-- **[Formally verifying agent-written full-stack web apps with PDD Kit](https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/)** — Thu, 05 Nov 2026 16:00:00 +0000
-  <p>AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer int...
-
-## GCP Updates
-
-- **[Generate longer AI videos with Omni 1.2 Flash in Google Vids at no cost.](https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/)** — Thu, 05 Nov 2026 20:00:00 +0000
-  Omni 1.2 Flash in Google Vids
