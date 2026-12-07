@@ -1,3 +1,46 @@
+# ☁️ Cloud Updates — 2026-12-07 20:32 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[How IBM automated IAM access key governance at enterprise scale](https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/)** — Mon, 07 Dec 2026 16:59:46 +0000
+  IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more t...
+- **[How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service](https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/)** — Mon, 07 Dec 2026 16:11:10 +0000
+  Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn...
+- **[How Meltwater boosted Elasticsearch performance with AWS Graviton4](https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/)** — Mon, 07 Dec 2026 15:58:41 +0000
+  Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving mo...
+- **[The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI](https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/)** — Mon, 07 Dec 2026 15:55:42 +0000
+  Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS L...
+- **[Retire your Kafka consumer loop with Amazon MSK and AWS Lambda](https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/)** — Mon, 07 Dec 2026 14:43:57 +0000
+  Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operat...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions](https://azure.microsoft.com/updates?id=582748)** — Mon, 07 Dec 2026 18:20:41 Z
+  Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate ...
+- **[[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces](https://azure.microsoft.com/updates?id=582502)** — Mon, 07 Dec 2026 17:34:29 Z
+  Customers who meet the prerequisites
+can now open a support case with Databricks directly from their Azure
+Databricks workspace, using the Get support...
+- **[[Launched] Generally Available: Terraform support for Azure HorizonDB](https://azure.microsoft.com/updates?id=578291)** — Mon, 07 Dec 2026 16:52:26 Z
+  Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative in...
+
+## GCP Updates
+
+- **[Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)** — Mon, 07 Dec 2026 18:00:00 +0000
+  Abstract intersecting boxes
+
+## IBM Cloud Updates
+
+- **[Dynamic short convolutions: a new primitive for transformers](https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers?utm_medium=rss&utm_source=rss)** — Mon, 07 Dec 2026 14:00:00 GMT
+  This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training over...
+- **[How atomic clocks keep time](https://research.ibm.com/blog/how-atomic-clocks-keep-time?utm_medium=rss&utm_source=rss)** — Mon, 07 Dec 2026 13:00:00 GMT
+  And here’s how researchers are making them small enough to go anywhere.
+
+
 # ☁️ Cloud Updates — 2026-12-06 16:10 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -870,41 +913,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Google Cloud introduces the Gemini agent.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/)** — Thu, 08 Oct 2026 12:05:00 +0000
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CloudGeminiAgent_hero.max-600x600.format-webp.webp" />Google Cloud’s new Gem...
-
-
-# ☁️ Cloud Updates — 2026-11-07 13:45 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[SageMaker Inference now supports Multi-Instance GPU to maximize GPU utilization for model endpoints](https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/)** — Fri, 06 Nov 2026 18:01:00 +0000
-  Amazon SageMaker Inference now supports GPU partitioning with NVIDIA Multi-Instance GPU (MIG), which divides one GPU into hardware-isolated partitions...
-- **[Taxonomy of agentic primitives in Amazon Quick](https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/)** — Fri, 06 Nov 2026 17:34:45 +0000
-  As we built Amazon Quick, its agents grew from answering questions to taking actions, and the same primitives kept getting rebuilt under different nam...
-- **[Serverless MCP server for AI agent data lake access on Amazon ECS Fargate](https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/)** — Fri, 06 Nov 2026 17:13:13 +0000
-  Learn how to build a serverless Model Context Protocol (MCP) server on Amazon ECS with AWS Fargate that gives AI agents secure, metadata-driven access...
-- **[Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 2](https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/)** — Fri, 06 Nov 2026 17:09:23 +0000
-  In Part 1 you built one governed agent. Part 2 scales the pattern to an enterprise: Amazon Bedrock AgentCore Gateway becomes the single front door and...
-- **[Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 1](https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1/)** — Fri, 06 Nov 2026 17:09:18 +0000
-  An AI agent that acts for a user raises an identity question that per-app OAuth and service accounts leave open: which agent may act for which user, a...
-
-## Azure Updates
-
-- **[Stop treating agents as one-off projects and start running them as a continuous discipline](https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/)** — Thu, 05 Nov 2026 17:00:00 +0000
-  <p>AI must be selected, architected, and managed as a continuous business discipline, not a series of isolated projects.</p>
-<p>The post <a href="http...
-- **[Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200](https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/)** — Thu, 05 Nov 2026 16:00:00 +0000
-  <p>Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results de...
-
-## GCP Updates
-
-- **[Detecting signs of hypertension using wearable sensors](https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/)** — Thu, 05 Nov 2026 16:01:08 +0000
-  Health & Bioscience
-
-## IBM Cloud Updates
-
-- **[Chicago’s bid to lead the country in quantum computing](https://research.ibm.com/blog/chicago-quantum-computer?utm_medium=rss&utm_source=rss)** — Fri, 06 Nov 2026 05:00:00 GMT
-  New IBM Quantum System Two supports Illinois’ place at the center of the American quantum computing industry.
