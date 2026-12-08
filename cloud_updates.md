@@ -1,3 +1,40 @@
+# ☁️ Cloud Updates — 2026-12-08 19:20 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)** — Tue, 08 Dec 2026 19:17:05 +0000
+  Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post w...
+- **[Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)** — Mon, 07 Dec 2026 21:20:42 +0000
+  Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can su...
+- **[High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache](https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/)** — Mon, 07 Dec 2026 17:08:31 +0000
+  Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not change...
+- **[Unify multi-service authentication for AI agents with AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/)** — Mon, 07 Dec 2026 16:54:18 +0000
+  If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies ...
+- **[How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/)** — Mon, 07 Dec 2026 16:45:13 +0000
+  Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock Age...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan](https://azure.microsoft.com/updates?id=582662)** — Tue, 08 Dec 2026 18:30:10 Z
+  Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides...
+
+## GCP Updates
+
+- **[Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.](https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/)** — Tue, 08 Dec 2026 17:00:00 +0000
+  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Snippet_Thumbnail_2784_x_1566px.max-600x600.format-webp.webp" />Google Pics ...
+
+## IBM Cloud Updates
+
+- **[Making 3D nanostack transistors the future of chip scaling](https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling?utm_medium=rss&utm_source=rss)** — Tue, 08 Dec 2026 13:00:00 GMT
+  IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.
+- **[How icephobic surface coatings keep machines running](https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running?utm_medium=rss&utm_source=rss)** — Tue, 08 Dec 2026 07:00:00 GMT
+  Materials that protect against ice are more effective and durable than ever, opening up new use cases.
+
+
 # ☁️ Cloud Updates — 2026-12-07 20:32 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -882,34 +919,3 @@ enhancement exte...
 
 - **[Building policy enforcement into the AI stack with Praxis](https://research.ibm.com/blog/building-policy-enforcement-into-the-ai-stack-with-praxis?utm_medium=rss&utm_source=rss)** — Mon, 09 Nov 2026 15:30:00 GMT
   From inference through gateways, agents, and policy controls, the Praxis Policy Engine is a programmable security guard for AI agents.
-
-
-# ☁️ Cloud Updates — 2026-11-08 14:05 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Kimi K3.1 Pro (Highspeed) now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock)** — Fri, 06 Nov 2026 22:47:00 GMT
-  <p>Today, Kimi K3.1 Pro from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance th...
-- **[Agent Registry is now generally available in AWS GovCloud (US-West) Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-agent-registry-govcloud-us-west/)** — Fri, 06 Nov 2026 19:48:00 GMT
-  <p>AWS Agent Registry, available through Amazon Bedrock AgentCore, is now available in the AWS GovCloud (US-West) Region.</p> 
-<p>AWS Agent Registry i...
-- **[Amazon MSK Replicator is now available in AWS GovCloud (US-East, US-West) Regions](https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-msk-replicator-additional-aws-regions)** — Fri, 06 Nov 2026 16:00:00 GMT
-  <p>You can now use Amazon MSK Replicator in the AWS GovCloud (US-East, US-West) Regions to replicate streaming data across <a href="https://aws.amazon...
-- **[Amazon Redshift expands SUPER data type to store strings up to 16 million bytes](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-redshift-expands-super-to-16-million-bytes/)** — Fri, 06 Nov 2026 16:00:00 GMT
-  <p><a href="https://aws.amazon.com/redshift/">Amazon Redshift</a> now supports individual strings up to 16 million bytes within <a href="https://docs....
-- **[AWS launches support for amortization of EC2 Capacity Blocks for ML](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-ec2-capacity-blocks-ml/)** — Fri, 06 Nov 2026 15:00:00 GMT
-  <p>AWS Data Exports for Cost and Usage Report (CUR) 2.0 and AWS Cost Explorer now amortize the upfront fee for Amazon EC2 Capacity Blocks for ML acros...
-
-## Azure Updates
-
-- **[Building the next generation of multimodal AI experiences with fal in Microsoft Foundry](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032)** — Fri, 06 Nov 2026 19:08:44 +0000
-  <p>Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.</p...
-
-## GCP Updates
-
-- **[Google Cloud introduces the Gemini agent.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/)** — Thu, 08 Oct 2026 12:05:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CloudGeminiAgent_hero.max-600x600.format-webp.webp" />Google Cloud’s new Gem...
