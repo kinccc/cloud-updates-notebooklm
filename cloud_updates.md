@@ -1,3 +1,40 @@
+# ☁️ Cloud Updates — 2026-12-09 22:06 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/)** — Wed, 09 Dec 2026 17:59:42 +0000
+  Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, ...
+- **[AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/)** — Wed, 09 Dec 2026 17:59:36 +0000
+  AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale ...
+- **[Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/)** — Tue, 08 Dec 2026 21:36:23 +0000
+  World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed...
+- **[Get transcripts in seconds with the new Amazon Transcribe synchronous API](https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/)** — Tue, 08 Dec 2026 21:31:51 +0000
+  Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript b...
+- **[How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/)** — Tue, 08 Dec 2026 19:52:51 +0000
+  CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic C...
+
+## Azure Updates
+
+- **[[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=582477)** — Wed, 09 Dec 2026 18:13:23 Z
+  We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apa...
+
+## GCP Updates
+
+- **[Bringing the Gemini agent to businesses everywhere](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)** — Wed, 09 Dec 2026 14:30:00 +0000
+  Video advertising the Gemini agent for businesses
+
+## IBM Cloud Updates
+
+- **[Wellcome Leap launches Quantum for Bio 2.0, IBM to support](https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss)** — Wed, 09 Dec 2026 14:00:00 GMT
+  IBM will give research teams in Wellcome Leap's new $40 million program access to its quantum computers.
+- **[Remembering Paul Horn, who helped shape modern computing](https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&utm_source=rss)** — Tue, 08 Dec 2026 20:00:00 GMT
+  The former IBM Research Director championed breakthroughs in semiconductors, supercomputing and AI, and changed how lab discoveries became products. H...
+
+
 # ☁️ Cloud Updates — 2026-12-08 19:20 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -870,52 +907,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp" />Google and Adobe are inte...
 - **[Google Cloud launches Gemini for healthcare.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/)** — Tue, 10 Nov 2026 13:00:00 +0000
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp" />Google Cloud launches G...
-
-
-# ☁️ Cloud Updates — 2026-11-09 17:12 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Introducing AWS Nitro Sandboxes on Amazon EKS, ECS and EC2 for hardware isolated pods, tasks and VMs](https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/)** — Mon, 09 Nov 2026 08:00:00 GMT
-  <p>AWS Nitro Sandboxes are now available as lightweight VMs managed by the Nitro Hypervisor. You can use Nitro Sandboxes for an Amazon EKS pod, or Ama...
-- **[Amazon MWAA Serverless supports Apache Airflow connections and variables](https://aws.amazon.com/about-aws/whats-new/2026/11/mwaa-serverless-connections-variables/)** — Fri, 06 Nov 2026 18:00:00 GMT
-  <p>Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Serverless now supports Apache Airflow connections and variables, so your workflows can r...
-
-## Azure Updates
-
-- **[[Launched] Generally Available: Azure Front Door TLS key exchange policy with post-quantum support](https://azure.microsoft.com/updates?id=577668)** — Thu, 05 Nov 2026 23:19:48 Z
-  Azure Front Door now supports configurable TLS key exchange
-policies, including hybrid post-quantum key exchange, to help you prepare for
-evolving cry...
-- **[[Launched] Generally Available: WAF Insights for Azure Application Gateway](https://azure.microsoft.com/updates?id=579280)** — Thu, 05 Nov 2026 17:11:31 Z
-  WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF...
-- **[[Launched] Generally Available: Azure Database for PostgreSQL stable REST API version 2026-10-01](https://azure.microsoft.com/updates?id=579300)** — Wed, 04 Nov 2026 18:42:12 Z
-  The Azure Database for PostgreSQL Flexible Server REST API version 2026-10-01 is now generally available. This stable API release introduces expanded ...
-- **[Generally Available: Route maps for Azure Route Server](https://azure.microsoft.com/updates?id=578966)** — Wed, 04 Nov 2026 18:39:41 Z
-  Route maps for Azure Route Server are now generally available in the Azure public cloud. Route maps provide fine-grained control over inbound and outb...
-- **[[In preview] Public Preview: Azure Firewall IPv6 now supports application rules](https://azure.microsoft.com/updates?id=579507)** — Wed, 04 Nov 2026 18:09:43 Z
-  Azure Firewall now supports application rules in IPv6
-Public Preview, enabling layer 7 filtering for IPv6 HTTP and HTTPS traffic. The
-enhancement exte...
-
-## GCP Updates
-
-- **[New survey finds enterprises trapped between legacy software and AI modernization](https://cloud.google.com/blog/products/ai-machine-learning/new-survey-finds-enterprises-trapped-between-legacy-software-and-ai-modernization/)** — Mon, 09 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph"><p>Throughout my career in cybersecurity and infrastructure protection — both in government and now at Google Cloud — I h...
-- **[Cloud CISO Perspectives: Our security forecast for 2027](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-security-forecast-2027/)** — Mon, 09 Nov 2026 16:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Welcome to the first Cloud CISO Perspectives for November 2026. Today...
-- **[Introducing TPU Sync: Fast KV cache and weight transfer for inference and RL on TPU](https://cloud.google.com/blog/topics/ai-infrastructure/introducing-tpu-sync-fast-kv-cache-and-weight-transfer-on-tpu/)** — Mon, 09 Nov 2026 13:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As frontier AI evolves from stateless single-turn prompts to million-...
-- **[Now generally available: GKE dynamic slicing for higher resilience, and efficiency for TPUs](https://cloud.google.com/blog/products/containers-kubernetes/gke-dynamic-slicing-on-tpus/)** — Mon, 09 Nov 2026 13:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Running large-scale AI workloads on TPU and Google Kubernetes Engine ...
-- **[Cloud Pathways, a distributed ML runtime for massive accelerator fleets, now GA](https://cloud.google.com/blog/topics/ai-infrastructure/cloud-pathways-a-distributed-ml-runtime-is-ga/)** — Mon, 09 Nov 2026 13:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Today, we are thrilled to announce the </span><strong style="vertical...
-
-## IBM Cloud Updates
-
-- **[Building policy enforcement into the AI stack with Praxis](https://research.ibm.com/blog/building-policy-enforcement-into-the-ai-stack-with-praxis?utm_medium=rss&utm_source=rss)** — Mon, 09 Nov 2026 15:30:00 GMT
-  From inference through gateways, agents, and policy controls, the Praxis Policy Engine is a programmable security guard for AI agents.
