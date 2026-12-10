@@ -1,3 +1,33 @@
+# ☁️ Cloud Updates — 2026-12-10 23:45 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)** — Thu, 10 Dec 2026 22:29:27 +0000
+  Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks th...
+- **[Build conversational voice agents on WebRTC with Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)** — Thu, 10 Dec 2026 21:29:28 +0000
+  Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service j...
+- **[How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)** — Thu, 10 Dec 2026 20:12:17 +0000
+  Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to ...
+- **[Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)** — Thu, 10 Dec 2026 19:11:01 +0000
+  Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated...
+- **[Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/)** — Thu, 10 Dec 2026 18:52:09 +0000
+  Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluator...
+
+## GCP Updates
+
+- **[Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** — Thu, 10 Dec 2026 17:00:00 +0000
+  Text "Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1" all over a light blue background with a person icon and the Gemini spark
+
+## IBM Cloud Updates
+
+- **[Benevolent AI agent swarms can bend a rogue agent’s behavior](https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior?utm_medium=rss&utm_source=rss)** — Thu, 10 Dec 2026 13:00:00 GMT
+  IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.
+
+
 # ☁️ Cloud Updates — 2026-12-09 22:06 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -880,30 +910,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   A developer’s guide to the hardware, software, and workflows unveiled at IBM Quantum Developer Conference 2026.
 - **[Tracking progress on the path to IBM Quantum Starling](https://research.ibm.com/blog/path-to-ibm-quantum-starling?utm_medium=rss&utm_source=rss)** — Wed, 11 Nov 2026 11:58:00 GMT
   Advances across parallel technology areas are laying the groundwork for fault-tolerant quantum computing by the end of the decade.
-
-
-# ☁️ Cloud Updates — 2026-11-10 15:25 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[You Wanted to Become AI-Native, and All You Got Was a Lousy Foundation](https://aws.amazon.com/blogs/enterprise-strategy/you-wanted-to-become-ai-native-and-all-you-got-was-a-lousy-foundation/)** — Thu, 07 May 2026 21:49:56 +0000
-  Always implement things when you actually need them, never when you just foresee that you need them. —Ron Jeffries, co-founder of Extreme Programming ...
-
-## Azure Updates
-
-- **[Retirement: Support for .NET 8 and .NET 9 on Static Web Apps is ending November 10, 2026](https://azure.microsoft.com/updates?id=575106)** — Mon, 09 Nov 2026 22:50:01 Z
-  Support for .NET
-8 and .NET 9 will end on November 10, 2026. Please transition your managed Functions APIs to .NET 10 by that date. Your apps will con...
-- **[[In preview] Public Preview: Modernize Arc-enabled Windows Servers with Azure File Sync](https://azure.microsoft.com/updates?id=579854)** — Mon, 09 Nov 2026 17:20:57 Z
-  Azure File Sync provides hybrid access or seamless migration of data from Windows Server to Azure Files while preserving the familiar local file serve...
-
-## GCP Updates
-
-- **[We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.](https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/)** — Tue, 10 Nov 2026 14:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp" />Google and Adobe are inte...
-- **[Google Cloud launches Gemini for healthcare.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/)** — Tue, 10 Nov 2026 13:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp" />Google Cloud launches G...
