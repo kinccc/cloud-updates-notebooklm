@@ -1,3 +1,28 @@
+# ☁️ Cloud Updates — 2026-12-12 00:11 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[You Wanted to Become AI-Native, and All You Got Was a Lousy Foundation](https://aws.amazon.com/blogs/enterprise-strategy/you-wanted-to-become-ai-native-and-all-you-got-was-a-lousy-foundation/)** — Thu, 07 May 2026 21:49:56 +0000
+  Always implement things when you actually need them, never when you just foresee that you need them. —Ron Jeffries, co-founder of Extreme Programming ...
+
+## Azure Updates
+
+- **[Research Shaping the Future of AI: Microsoft at NeurIPS 2026](https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/)** — Fri, 11 Dec 2026 02:00:19 +0000
+  <p>Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. </p>
+<p>Microsoft's AI ...
+
+## GCP Updates
+
+- **[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)** — Fri, 11 Dec 2026 17:00:02 +0000
+  Health & Bioscience
+- **[Global models, local rivers: our flood forecasting pilot with the WMO](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/)** — Tue, 08 Dec 2026 22:34:04 +0000
+  Climate & Sustainability
+
+
 # ☁️ Cloud Updates — 2026-12-10 23:45 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -830,83 +855,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching](https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/)** — Wed, 11 Nov 2026 19:54:00 +0000
   Health & Bioscience
-
-
-# ☁️ Cloud Updates — 2026-11-12 15:47 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How Zillow runs 100 million daily notifications on AWS Step Functions](https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/)** — Wed, 11 Nov 2026 23:25:00 +0000
-  Zillow sends more than 100 million personalized notifications a day, each as a short-lived AWS Step Functions Express workflow. See how the Comms Expe...
-
-## Azure Updates
-
-- **[[In preview] Public Preview: Rate limit grouping for Azure Front Door Premium WAF](https://azure.microsoft.com/updates?id=580155)** — Wed, 11 Nov 2026 18:18:27 Z
-  Announcing the public preview
-of rate limit grouping for Azure Web Application Firewall (WAF) on Azure Front
-Door Premium. By default, a rate limit ru...
-- **[[In preview] Public Preview: Distributed accelerator for cloud storage on AKS](https://azure.microsoft.com/updates?id=578454)** — Tue, 10 Nov 2026 20:08:32 Z
-  Distributed accelerator for cloud storage (DACS) is now in public preview for AI workloads running on Azure Kubernetes Service (AKS). DACS is a distri...
-- **[[Launched] Generally Available: Azure Functions support for .NET 11](https://azure.microsoft.com/updates?id=578773)** — Tue, 10 Nov 2026 20:07:45 Z
-  Azure Functions support for .NET 11 is now generally available.You can now
-build Azure Functions apps targeting .NET 11 using the isolated worker mode...
-- **[[In preview] Public Preview: Azure Front Door adds native gRPC support](https://azure.microsoft.com/updates?id=579383)** — Tue, 10 Nov 2026 18:55:53 Z
-  Announcing the public preview of gRPC support in Azure Front
-Door. Build and deliver gRPC applications through
-Azure Front Door Standard and Premium. ...
-- **[[Launched] Generally Available: Azure Front Door edge actions](https://azure.microsoft.com/updates?id=579310)** — Tue, 10 Nov 2026 18:55:09 Z
-  Announcing the general availability of Azure Front Door edge
-actions (serverless compute at the edge). With edge actions, customers can execute lightw...
-
-## GCP Updates
-
-- **[Google Cloud leaders share what to expect in cybersecurity for 2027.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027/)** — Wed, 11 Nov 2026 17:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Security_social-share.max-600x600.format-webp.webp" />In our Security 2027 a...
-- **[Get certified as a Google Cloud Professional Agentic Architect.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect/)** — Wed, 11 Nov 2026 17:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google_cloud_certified_social.max-600x600.format-webp.webp" />Today we annou...
-
-## IBM Cloud Updates
-
-- **[What is a spin qubit?](https://research.ibm.com/blog/spin-qubits-explained?utm_medium=rss&utm_source=rss)** — Thu, 12 Nov 2026 15:30:00 GMT
-  A possible path toward building larger quantum computers involves encoding quantum information in the spins of electrons.
-
-
-# ☁️ Cloud Updates — 2026-11-11 14:56 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls](https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/)** — Tue, 10 Nov 2026 16:48:09 +0000
-  Application teams in regulated enterprises can execute self-service regional failover with Amazon Application Recovery Controller (ARC) Region Switch,...
-- **[Transforming fleet analytics for Novus Hi-Tech through agentic AI](https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/)** — Mon, 09 Nov 2026 20:34:35 +0000
-  Learn how Novus Hi-Tech, with the AWS Prototyping and AI Customer Engineering (PACE) team, built FleetGPT, an agentic AI solution on Amazon Bedrock th...
-- **[How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN](https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/)** — Mon, 09 Nov 2026 20:15:09 +0000
-  DeepL runs a multi-Region hybrid network across multiple AWS Regions and AWS Direct Connect locations. See how DeepL drains a single Direct Connect li...
-
-## Azure Updates
-
-- **[Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents](https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/)** — Tue, 10 Nov 2026 20:52:56 +0000
-  <p>Microsoft researchers have discovered &#8220;Lazarus,&#8221; a backdoor technique that can reprogram dormant neurons in an AI model, causing an oth...
-
-## GCP Updates
-
-- **[Exploring the world's languages with Language Explorer](https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/)** — Mon, 09 Nov 2026 20:29:39 +0000
-  Natural Language Processing
-
-## IBM Cloud Updates
-
-- **[Tracking progress on the path to IBM Quantum Starling](https://research.ibm.com/blog/path-to-starling?utm_medium=rss&utm_source=rss)** — Wed, 11 Nov 2026 13:00:00 GMT
-  Advances across parallel technology areas are laying the groundwork for fault-tolerant quantum computing by the end of the decade.
-- **[The year of advantage—and what comes next](https://research.ibm.com/blog/qdc-2026?utm_medium=rss&utm_source=rss)** — Wed, 11 Nov 2026 12:00:00 GMT
-  IBM Quantum Developer Conference 2026 brings advances in hardware, software, and applications for turning quantum advantage into real-world impact.
-- **[QDC 2026: what quantum developers need to know](https://research.ibm.com/blog/dev-tools-qdc-2026?utm_medium=rss&utm_source=rss)** — Wed, 11 Nov 2026 11:59:00 GMT
-  A developer’s guide to the hardware, software, and workflows unveiled at IBM Quantum Developer Conference 2026.
-- **[Tracking progress on the path to IBM Quantum Starling](https://research.ibm.com/blog/path-to-ibm-quantum-starling?utm_medium=rss&utm_source=rss)** — Wed, 11 Nov 2026 11:58:00 GMT
-  Advances across parallel technology areas are laying the groundwork for fault-tolerant quantum computing by the end of the decade.
