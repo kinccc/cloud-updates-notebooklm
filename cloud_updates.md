@@ -1,3 +1,31 @@
+# ☁️ Cloud Updates — 2026-12-12 22:55 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)** — Fri, 11 Dec 2026 16:12:47 +0000
+  Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role i...
+
+## Azure Updates
+
+- **[Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/)** — Wed, 09 Dec 2026 18:00:00 +0000
+  <p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA ...
+
+## GCP Updates
+
+- **[Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding](https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/)** — Fri, 11 Dec 2026 21:00:00 +0000
+  <div class="block-paragraph_advanced"><p style="text-align: center;"><span style="color: #000000; display: block; font-size: 16px; font-style: italic;...
+- **[Practical steps to harden your cloud against machine-speed account takeover](https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/)** — Fri, 11 Dec 2026 18:20:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Autonomous systems are changing threat economics and reshaping cloud ...
+- **[Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini](https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/)** — Fri, 11 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Security teams across organizations today don't lack data—they're ove...
+- **[Build production-grade voice and video agents with Gemini with this reference architecture](https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/)** — Fri, 11 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Live audio and video agents are quickly becoming the front door to en...
+
+
 # ☁️ Cloud Updates — 2026-12-12 00:11 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
