@@ -1,3 +1,35 @@
+# ☁️ Cloud Updates — 2026-12-15 03:14 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[From pilot to production: What it takes to deploy AWS Quick at enterprise scale](https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/)** — Mon, 14 Dec 2026 20:02:11 +0000
+  After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and...
+- **[re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)** — Mon, 14 Dec 2026 18:44:07 +0000
+  At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands A...
+
+## Azure Updates
+
+- **[Small model edits can remove AI refusal behavior, but a training-based defense persists](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/)** — Mon, 14 Dec 2026 17:01:03 +0000
+  <p>The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defe...
+
+## GCP Updates
+
+- **[Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/)** — Mon, 14 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Over the past year, we rebuilt two core pieces of the </span><a href=...
+- **[GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets](https://cloud.google.com/blog/products/networking/gke-granular-nat/)** — Mon, 14 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When applications running in </span><a href="https://cloud.google.com...
+- **[How Pyl.Tech automated its project delivery governance with the Gemini agent](https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/)** — Mon, 14 Dec 2026 14:00:00 +0000
+  <div class="block-paragraph_advanced"><p><strong style="vertical-align: baseline;">At a glance</strong></p>
+<ul>
+<li style="vertical-align: baseline;"...
+- **[Why “fast wrong answers” break autonomous AI — and the right approach to fix it](https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/)** — Mon, 14 Dec 2026 13:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When a human analyst opens a dashboard that’s running with a 30-secon...
+
+
 # ☁️ Cloud Updates — 2026-12-13 22:38 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -811,69 +843,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   At SC26 in Chicago, IBM and partners show how quantum computers are integrating into workflows and tools that the supercomputing workforce already run...
 - **[IBM, AMD advance quantum error correction decoding at scale](https://research.ibm.com/blog/pelagos?utm_medium=rss&utm_source=rss)** — Mon, 16 Nov 2026 15:59:00 GMT
   New open-source tool from IBM and AMD helps researchers evaluate quantum error-correction decoders at scale for future fault-tolerant quantum systems.
-
-
-# ☁️ Cloud Updates — 2026-11-15 14:32 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Production MLOps at GS Caltex with Amazon SageMaker Canvas, part 1](https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1/)** — Fri, 13 Nov 2026 23:22:09 +0000
-  GS Caltex connects Amazon SageMaker Canvas to Amazon SageMaker Pipelines so process engineers' no-code models run in production. This post shows how M...
-- **[Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard](https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/)** — Fri, 13 Nov 2026 22:30:12 +0000
-  Coding agents work in tasks, and the number that matters is cost per solved task, not price per token. In this post, you use the AWS CDK to deploy Lit...
-- **[Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/)** — Fri, 13 Nov 2026 22:02:39 +0000
-  Amazon Bedrock AgentCore runtime V2 snapshots your initialized environment and restores it for each new session, so session start no longer grows with...
-- **[OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures](https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/)** — Fri, 13 Nov 2026 21:53:40 +0000
-  Deploy OpenFold3-preview from Amazon SageMaker JumpStart to predict 3D structures of proteins, DNA, RNA, and ligand complexes in your own AWS account....
-- **[Cost-optimizing AssemblyAI speech-to-text inference on AWS with Amazon EC2 Spot](https://aws.amazon.com/blogs/machine-learning/cost-optimizing-assemblyai-speech-to-text-inference-on-aws-with-amazon-ec2-spot/)** — Fri, 13 Nov 2026 19:35:35 +0000
-  Learn how AssemblyAI runs cost-optimized speech-to-text inference at scale on AWS, using Amazon ECS, Amazon EC2 Spot GPU instances, and an Amazon SQS-...
-
-## GCP Updates
-
-- **[New AI agent observability and governance across BigQuery and Looker](https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker/)** — Fri, 13 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As enterprises move AI agents from experimental prototypes into produ...
-- **[Where supercomputing meets agentic AI: What’s new in Google Cloud HPC and AI at SC26](https://cloud.google.com/blog/topics/hpc/whats-new-in-hpc-and-ai-at-sc26/)** — Fri, 13 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Computational scientists and HPC engineers have always been among the...
-- **[From OLAP to OLTP: How Copel Simplified Reverse ETL Using BigQuery's Native Export to AlloyDB](https://cloud.google.com/blog/products/data-analytics/reverse-etl-bigquery-exports-to-alloydb/)** — Fri, 13 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Bridging the gap between analytical systems (OLAP) and transactional ...
-- **[Chrome Enterprise brings more protections to healthcare technologies](https://cloud.google.com/blog/products/chrome-enterprise/chrome-enterprise-brings-more-protections-to-healthcare-technologies/)** — Thu, 12 Nov 2026 18:55:00 +0000
-  <div class="block-paragraph"><p>Healthcare is adopting AI quickly, and it's moving beyond chat. Clinical teams are starting to use AI agents that draf...
-
-
-# ☁️ Cloud Updates — 2026-11-14 13:57 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How Thermo Fisher Scientific built AI-powered patient matching on AWS](https://aws.amazon.com/blogs/architecture/how-thermo-fisher-scientific-built-ai-powered-patient-matching-on-aws/)** — Fri, 13 Nov 2026 20:26:58 +0000
-  Learn how Thermo Fisher Scientific built an AI-powered patient-matching platform on AWS, modernizing its clinical trial recruitment data foundation an...
-
-## Azure Updates
-
-- **[Retirement: Azure Data Share will be retired on November 12, 2029](https://azure.microsoft.com/updates?id=578818)** — Fri, 13 Nov 2026 19:54:45 Z
-  Azure Data Share will retire on November 12, 2029. Before that date, transition your data sharing workloads to Microsoft Fabric, which offers External...
-- **[[In preview] Public Preview: JWT validation with Azure Front Door Auth Policy](https://azure.microsoft.com/updates?id=577673)** — Thu, 12 Nov 2026 22:36:37 Z
-  JSON Web Token (JWT) validation through Azure Front Door Auth Policy is now in public preview on Azure Front Door Premium. Validate bearer tokens issu...
-- **[[Launched] Generally Available: Azure Front Door mutual TLS authentication](https://azure.microsoft.com/updates?id=577678)** — Thu, 12 Nov 2026 22:27:35 Z
-  Mutual TLS (mTLS), also known as client certificate
-authentication, is now generally available on Azure Front Door Premium. Use
-X.509 client certifica...
-- **[[In preview] Public Preview: Auto scaling of ingestion limits in Azure Monitor workspace](https://azure.microsoft.com/updates?id=578207)** — Thu, 12 Nov 2026 18:23:52 Z
-  Auto scaling introduces a
-per-workspace capability in Azure Monitor Workspace (AMW) to automatically
-scale ingestion limits based on observed usage pa...
-- **[[In preview] Public Preview: SQL performance monitoring for Azure SQL Managed Instance](https://azure.microsoft.com/updates?id=574158)** — Thu, 12 Nov 2026 16:59:40 Z
-  The public preview of Microsoft-managed performance
-monitoring for Azure SQL Managed Instance is now available. Customers monitoring business-critical...
-
-## GCP Updates
-
-- **[Advancing science & engineering with Antigravity’s /teamwork](https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/)** — Fri, 13 Nov 2026 20:47:18 +0000
-  Education Innovation
