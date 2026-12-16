@@ -1,3 +1,33 @@
+# ☁️ Cloud Updates — 2026-12-16 17:47 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Trust in Depth at work: Let agents do more, on your terms](https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/)** — Wed, 16 Dec 2026 16:43:51 +0000
+  AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking r...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal](https://azure.microsoft.com/updates?id=583252)** — Tue, 15 Dec 2026 19:03:39 Z
+  Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn
+more.
+- **[[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2](https://azure.microsoft.com/updates?id=580100)** — Mon, 14 Dec 2026 18:39:50 Z
+  Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing s...
+
+## GCP Updates
+
+- **[Generate more AI videos in Google Vids through January 31](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/)** — Wed, 16 Dec 2026 17:00:00 +0000
+  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" />Generate up to 25 free ...
+
+## IBM Cloud Updates
+
+- **[What if sharing memory could make AI smarter?](https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter?utm_medium=rss&utm_source=rss)** — Wed, 16 Dec 2026 15:45:00 GMT
+  As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving perfor...
+
+
 # ☁️ Cloud Updates — 2026-12-16 02:49 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
