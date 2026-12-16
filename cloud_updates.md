@@ -1,3 +1,39 @@
+# ☁️ Cloud Updates — 2026-12-16 02:49 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)** — Tue, 15 Dec 2026 20:43:18 +0000
+  Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innova...
+- **[Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)** — Tue, 15 Dec 2026 19:38:01 +0000
+  Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how...
+- **[Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/)** — Tue, 15 Dec 2026 19:22:56 +0000
+  Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We ...
+- **[When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/)** — Tue, 15 Dec 2026 16:39:10 +0000
+  Most teams start with a Q&amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at movi...
+- **[Harness engineering in practice: moving Deep Insight from development to production](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/)** — Tue, 15 Dec 2026 16:34:45 +0000
+  Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components...
+
+## Azure Updates
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** — Mon, 14 Dec 2026 17:00:00 +0000
+  <p>At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.</p>
+<p>The post <a href="https://azure.mi...
+
+## GCP Updates
+
+- **[Gemini Decision 2: A frontier decision model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** — Tue, 15 Dec 2026 21:00:00 +0000
+  A blue background with text reading: "Gemini Decision 2"
+
+## IBM Cloud Updates
+
+- **[Managed workflows for quantum-classical applications](https://research.ibm.com/blog/managed-workflows?utm_medium=rss&utm_source=rss)** — Mon, 14 Dec 2026 05:00:00 GMT
+  Built for emerging quantum-centric supercomputing workloads, managed workflows help orchestrate quantum processors, GPUs, storage and compute resource...
+
+
 # ☁️ Cloud Updates — 2026-12-15 03:14 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -813,33 +849,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[How low-SWaP radar is making sophisticated sensing smarter](https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter?utm_medium=rss&utm_source=rss)** — Tue, 17 Nov 2026 12:00:00 GMT
   Low size, weight, and power are key to useful radar systems, and it takes more than one breakthrough component to make them work.
-
-
-# ☁️ Cloud Updates — 2026-11-16 16:46 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Get answers from tables with tabular search in Amazon Bedrock Managed Knowledge Base](https://aws.amazon.com/blogs/machine-learning/get-answers-from-tables-with-tabular-search-in-amazon-bedrock-managed-knowledge-base/)** — Mon, 16 Nov 2026 16:12:16 +0000
-  Amazon Bedrock Managed Knowledge Base now supports tabular search, so agentic retrieval can answer questions over CSV, XLSX, and XLS files. It looks u...
-- **[Best practices for writing Denied Topics in Amazon Bedrock Guardrails](https://aws.amazon.com/blogs/machine-learning/best-practices-for-writing-denied-topics-in-amazon-bedrock-guardrails/)** — Mon, 16 Nov 2026 15:48:01 +0000
-  With Denied Topics in Amazon Bedrock Guardrails, you block a content category by describing it in plain language, and the guardrail matches by meaning...
-- **[Customize answers per tenant in Amazon Bedrock Managed Knowledge Base](https://aws.amazon.com/blogs/machine-learning/customize-answers-per-tenant-in-amazon-bedrock-managed-knowledge-base/)** — Mon, 16 Nov 2026 15:46:28 +0000
-  Retrieval instructions in Amazon Bedrock Managed Knowledge Base set the voice, format, retrieval guidance, and answer policy for each tenant on shared...
-- **[Use prompt caching with open-weight models on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/use-prompt-caching-with-open-weight-models-on-amazon-bedrock/)** — Mon, 16 Nov 2026 15:42:41 +0000
-  Many generative AI applications resend the same long context on every request. Prompt caching lets open-weight models on Amazon Bedrock reuse it to re...
-
-## GCP Updates
-
-- **[New AI training performance benchmarks for Google TPUs](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus/)** — Mon, 16 Nov 2026 16:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ironwood_board.max-600x600.format-webp.webp" />In the latest MLPerf Training...
-
-## IBM Cloud Updates
-
-- **[SC26: IBM shows progress in bringing quantum & HPC together](https://research.ibm.com/blog/sc26?utm_medium=rss&utm_source=rss)** — Mon, 16 Nov 2026 16:00:00 GMT
-  At SC26 in Chicago, IBM and partners show how quantum computers are integrating into workflows and tools that the supercomputing workforce already run...
-- **[IBM, AMD advance quantum error correction decoding at scale](https://research.ibm.com/blog/pelagos?utm_medium=rss&utm_source=rss)** — Mon, 16 Nov 2026 15:59:00 GMT
-  New open-source tool from IBM and AMD helps researchers evaluate quantum error-correction decoders at scale for future fault-tolerant quantum systems.
