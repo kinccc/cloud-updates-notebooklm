@@ -1,3 +1,29 @@
+# ☁️ Cloud Updates — 2026-12-17 13:59 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)** — Wed, 16 Dec 2026 20:36:31 +0000
+  Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing ...
+- **[How Sevii builds autonomous cyber defense agents with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)** — Wed, 16 Dec 2026 19:53:32 +0000
+  Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, inve...
+
+## GCP Updates
+
+- **[Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/)** — Wed, 16 Dec 2026 21:50:44 +0000
+  Earth AI
+- **[Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/)** — Tue, 15 Dec 2026 20:59:00 +0000
+  Algorithms & Theory
+
+## IBM Cloud Updates
+
+- **[World models and the rise of physical AI for industry](https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry?utm_medium=rss&utm_source=rss)** — Thu, 17 Dec 2026 13:00:00 GMT
+  IBM researchers are teaching AI to reason about the machines that keep industry running.
+
+
 # ☁️ Cloud Updates — 2026-12-16 17:47 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -850,32 +876,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Anyone can create a personal avatar of themselves in Google Vids, at no cost.](https://blog.google/products-and-platforms/products/workspace/vids-personal-avatars-no-cost/)** — Tue, 17 Nov 2026 17:00:00 +0000
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Vids_Personal_Avatars_Freemium_.max-600x600.format-webp_Z6WC258.webp" />Crea...
-
-
-# ☁️ Cloud Updates — 2026-11-17 16:43 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How Rakbank built centralized observability at scale with Amazon OpenSearch Service](https://aws.amazon.com/blogs/architecture/how-rakbank-built-centralized-observability-at-scale-with-amazon-opensearch-service/)** — Tue, 17 Nov 2026 16:03:22 +0000
-  Rakbank re-platformed logging for its retail digital banking workloads on a cross-account, Multi-AZ Amazon OpenSearch Service design that ingests ~150...
-- **[Announcing updates to the AWS Well-Architected Framework](https://aws.amazon.com/blogs/architecture/announcing-updates-to-the-aws-well-architected-framework-3/)** — Mon, 16 Nov 2026 20:03:26 +0000
-  Updates to the AWS Well-Architected Framework reorganize it into Well-Architected Cloud Foundations and Well-Architected Cloud Workloads, add new best...
-
-## Azure Updates
-
-- **[TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient](https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/)** — Mon, 16 Nov 2026 17:01:35 +0000
-  <p>AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cu...
-
-## GCP Updates
-
-- **[The era of autonomous attacks has arrived.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/)** — Mon, 16 Nov 2026 18:30:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Threat_Tracker.max-600x600.format-webp.webp" />See how bad actors are shifti...
-
-## IBM Cloud Updates
-
-- **[How low-SWaP radar is making sophisticated sensing smarter](https://research.ibm.com/blog/how-low-sWaP-radar-is-making-sensing-smarter?utm_medium=rss&utm_source=rss)** — Tue, 17 Nov 2026 12:00:00 GMT
-  Low size, weight, and power are key to useful radar systems, and it takes more than one breakthrough component to make them work.
