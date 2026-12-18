@@ -1,3 +1,42 @@
+# ☁️ Cloud Updates — 2026-12-18 13:40 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[The Human Side of Building AI Teams: When Experts Become Beginners](https://aws.amazon.com/blogs/enterprise-strategy/the-human-side-of-building-ai-teams-when-experts-become-beginners/)** — Thu, 17 Dec 2026 18:58:34 +0000
+  The most common cause of failure in leadership is produced by treating adaptive challenges as if they were technical problems. —Ronald Heifetz et al.,...
+
+## Azure Updates
+
+- **[TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient](https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/)** — Mon, 16 Nov 2026 17:01:35 +0000
+  <p>AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cu...
+
+## GCP Updates
+
+- **[Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler](https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/)** — Fri, 18 Dec 2026 01:00:00 +0000
+  <div class="block-paragraph_advanced"><p><a href="https://www.antler.co/" rel="noopener" target="_blank"><strong style="text-decoration: underline; ve...
+- **[From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL](https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/)** — Thu, 17 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">You can eliminate knowledge latency during critical incident response...
+- **[Put chaos on a schedule: Automating fault experiments with Cloud Workflows](https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/)** — Thu, 17 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When was the last time you ran a chaos experiment, and how much has y...
+- **[What’s new in PostgreSQL 19, now available in Cloud SQL](https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/)** — Thu, 17 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Following the open-source community's general availability release of...
+- **[1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/)** — Thu, 17 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In agentic reinforcement learning (RL), a model doesn’t just predict ...
+
+## IBM Cloud Updates
+
+- **[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch?utm_medium=rss&utm_source=rss)** — Thu, 17 Dec 2026 17:15:41 GMT
+  
+- **[Programmatic inference: compiling requests into self-verifying programs](https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss)** — Thu, 17 Dec 2026 15:00:00 GMT
+  
+- **[Expanding access for quantum hardware research](https://research.ibm.com/blog/falcon-2026?utm_medium=rss&utm_source=rss)** — Thu, 17 Dec 2026 05:00:00 GMT
+  We’re making the IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth.
+
+
 # ☁️ Cloud Updates — 2026-12-17 13:59 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -854,25 +893,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In June we introduced the </span><a href="https://cloud.google.com/bl...
 - **[Testing changes, fast: Introducing agentic assessments in Database Center](https://cloud.google.com/blog/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/)** — Wed, 18 Nov 2026 17:00:00 +0000
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Applying recommendations to a production database can feel risky if y...
-
-
-# ☁️ Cloud Updates — 2026-11-18 16:13 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[AI, Technical Debt, and the Path to Real Fluency](https://aws.amazon.com/blogs/enterprise-strategy/ai-technical-debt-and-the-path-to-real-fluency/)** — Tue, 14 Apr 2026 19:58:36 +0000
-  Every enterprise leader I talk to right now is wrestling with the same three problems.&nbsp;They’re&nbsp;not unique to any one industry or company siz...
-
-## Azure Updates
-
-- **[Can AI help build a healthier future?](https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/)** — Tue, 17 Nov 2026 16:52:17 +0000
-  <p>What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Micro...
-
-## GCP Updates
-
-- **[Anyone can create a personal avatar of themselves in Google Vids, at no cost.](https://blog.google/products-and-platforms/products/workspace/vids-personal-avatars-no-cost/)** — Tue, 17 Nov 2026 17:00:00 +0000
-  <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Vids_Personal_Avatars_Freemium_.max-600x600.format-webp_Z6WC258.webp" />Crea...
