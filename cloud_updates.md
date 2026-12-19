@@ -1,3 +1,29 @@
+# ☁️ Cloud Updates — 2026-12-19 12:57 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[How we built a composable clinical data layer at Merck & Co., Inc.](https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/)** — Thu, 17 Dec 2026 18:37:53 +0000
+  Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities...
+
+## Azure Updates
+
+- **[Can AI help build a healthier future?](https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/)** — Tue, 17 Nov 2026 16:52:17 +0000
+  <p>What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Micro...
+
+## GCP Updates
+
+- **[Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/)** — Fri, 18 Dec 2026 22:05:00 +0000
+  Machine Intelligence
+- **[Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini/)** — Fri, 18 Dec 2026 19:40:00 +0000
+  Algorithms & Theory
+- **[Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)** — Fri, 18 Dec 2026 16:53:57 +0000
+  Health & Bioscience
+
+
 # ☁️ Cloud Updates — 2026-12-18 13:40 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -848,48 +874,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Small businesses, big results: How teams scale with AI](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/)** — Thu, 19 Nov 2026 17:00:00 +0000
   A montage of four U.S. small business owners using Google Workspace with Gemini on their phones and laptops to run their businesses.
-
-
-# ☁️ Cloud Updates — 2026-11-19 16:21 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda](https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/)** — Thu, 19 Nov 2026 00:36:23 +0000
-  Learn how Aderant modernized the data pipeline behind its Stridyn legal analytics platform with Apache Iceberg, AWS Lambda, and AWS Glue, moving from ...
-- **[How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose](https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/)** — Wed, 18 Nov 2026 20:37:39 +0000
-  United Airlines built a near-real-time change data capture pipeline that replicates reference data from Amazon Aurora MySQL to open Apache Iceberg tab...
-- **[Resilience testing your agents on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore/)** — Wed, 18 Nov 2026 20:06:14 +0000
-  When an AI agent's tools fail or return corrupted data, does it fail safe or confidently fabricate an answer? Learn how to inject tool-level faults (c...
-- **[Block DNS threats with Infoblox rules in Amazon Route 53 Resolver DNS Firewall](https://aws.amazon.com/blogs/architecture/block-dns-threats-with-infoblox-rules-in-amazon-route-53-resolver-dns-firewall/)** — Wed, 18 Nov 2026 18:35:14 +0000
-  Infoblox Threat Defense is now available in preview in Amazon Route 53 Resolver DNS Firewall, providing partner-managed DNS threat intelligence. Learn...
-
-## Azure Updates
-
-- **[Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/)** — Tue, 17 Nov 2026 18:35:00 +0000
-  <p>Our new integrations let AI agents reason across Oracle’s business-critical data.</p>
-<p>The post <a href="https://azure.microsoft.com/en-us/blog/m...
-- **[Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/)** — Tue, 17 Nov 2026 18:35:00 +0000
-  <p>At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered syste...
-- **[Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/)** — Tue, 17 Nov 2026 18:35:00 +0000
-  <p>At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let yo...
-- **[Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/)** — Tue, 17 Nov 2026 18:20:00 +0000
-  <p>Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads.<...
-- **[Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/)** — Tue, 17 Nov 2026 18:15:00 +0000
-  <p>Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams i...
-
-## GCP Updates
-
-- **[ARMORY CASTLE Exploits vSphere](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/)** — Thu, 19 Nov 2026 14:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John...
-- **[A bridge to modernization: What IDC’s Market Note says about Cameyo by Google](https://cloud.google.com/blog/products/chrome-enterprise/a-bridge-to-modernization-what-idcs-market-note-says-about-cameyo-by-google/)** — Wed, 18 Nov 2026 21:36:00 +0000
-  <div class="block-paragraph"><p>Organizations are increasingly adopting generative and agentic AI as they look for ways to unlock more business value....
-- **[EMEA startups building the next-generation of agents on Google Cloud](https://cloud.google.com/blog/topics/startups/google-cloud-highlights-emea-startup-momentum-at-slush-2026/)** — Wed, 18 Nov 2026 17:30:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As thousands of founders, investors, and technology leaders gather in...
-- **[What’s new in OKF v0.3: enterprise-ready knowledge, use cases, and skills](https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3/)** — Wed, 18 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In June we introduced the </span><a href="https://cloud.google.com/bl...
-- **[Testing changes, fast: Introducing agentic assessments in Database Center](https://cloud.google.com/blog/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/)** — Wed, 18 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Applying recommendations to a production database can feel risky if y...
