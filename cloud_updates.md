@@ -1,3 +1,46 @@
+# ☁️ Cloud Updates — 2026-12-20 13:03 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)** — Fri, 18 Dec 2026 19:10:24 +0000
+  GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock consol...
+- **[Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)** — Fri, 18 Dec 2026 18:44:55 +0000
+  Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or...
+- **[Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)** — Fri, 18 Dec 2026 18:17:12 +0000
+  AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility...
+- **[Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)** — Thu, 17 Dec 2026 21:02:54 +0000
+  AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows on...
+- **[Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/)** — Thu, 17 Dec 2026 18:31:34 +0000
+  GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on C...
+
+## Azure Updates
+
+- **[Strengthening security through modernization](https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/)** — Fri, 18 Dec 2026 17:00:25 +0000
+  <p> Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standard...
+- **[Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/)** — Thu, 17 Dec 2026 17:00:00 +0000
+  <p>Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.</p>
+<p>The post <a href="https://azur...
+- **[Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/)** — Wed, 16 Dec 2026 21:00:00 +0000
+  <p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right contr...
+
+## GCP Updates
+
+- **[Reduce your AI spend and accelerate coding agent development with Spanner Graph](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/)** — Fri, 18 Dec 2026 21:30:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As AI coding agents become more central to software development, ente...
+- **[How 10 cybersecurity startups are turning autonomous defense into a growth engine](https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/)** — Fri, 18 Dec 2026 20:30:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In modern business, speed is the ultimate differentiator. Across ever...
+- **[How our field engineers fixed production issues faster with real-time agent evaluation](https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/)** — Fri, 18 Dec 2026 20:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Deploying a conversational agent is only part of preparing it for pro...
+- **[Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox](https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/)** — Recent
+  
+- **[Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud](https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/)** — Recent
+  
+
+
 # ☁️ Cloud Updates — 2026-12-19 12:57 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -842,35 +885,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   Generative AI
 - **[A game you cannot win unless you have a quantum computer](https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/)** — Thu, 19 Nov 2026 20:03:00 +0000
   Quantum
-
-
-# ☁️ Cloud Updates — 2026-11-20 15:55 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS](https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/)** — Fri, 20 Nov 2026 01:10:14 +0000
-  Cognition gave its AI software engineer, Devin, a cloud Mac. Each Devin session gets a fresh macOS VM on Amazon EC2 Mac bare metal hosts, so Devin can...
-- **[How Country Road Group built a pattern-driven integration solution on AWS](https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/)** — Thu, 19 Nov 2026 23:07:30 +0000
-  Country Road Group replaced Microsoft BizTalk with a pattern-driven, serverless integration platform on AWS. Learn how its Strategic Integration Platf...
-
-## Azure Updates
-
-- **[Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia](https://azure.microsoft.com/updates?id=580700)** — Fri, 20 Nov 2026 00:00:14 Z
-  Multiparty private offers give Microsoft partners a way to procure third-party cloud and AI solutions for customers through Marketplace. Software comp...
-- **[[Launched] Generally Available: Soft delete in Azure Compute Gallery](https://azure.microsoft.com/updates?id=581907)** — Thu, 19 Nov 2026 23:47:55 Z
-  Soft delete in Azure Compute Gallery is now generally available, so you can recover image versions that were deleted by accident. You can set a retent...
-- **[[In preview] Public Preview: PostgreSQL 19 on Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=574587)** — Thu, 19 Nov 2026 23:25:49 Z
-  You can now try PostgreSQL 19 in public preview on Azure Database for PostgreSQL – Flexible Server in the East Asia region. With this preview, you can...
-- **[[In preview] Public Preview: Zone resilience for Azure VMs](https://azure.microsoft.com/updates?id=581254)** — Thu, 19 Nov 2026 20:34:19 Z
-  Zone resilience for Azure VMs, now in public preview, lets you recover an eligible zonal VM in another availability zone in the same region, retaining...
-- **[[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL](https://azure.microsoft.com/updates?id=579579)** — Thu, 19 Nov 2026 17:25:28 Z
-  Database Agent helps you detect, understand, and respond to database health and performance issues more quickly in Azure Database for PostgreSQL. It p...
-
-## GCP Updates
-
-- **[Small businesses, big results: How teams scale with AI](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/)** — Thu, 19 Nov 2026 17:00:00 +0000
-  A montage of four U.S. small business owners using Google Workspace with Gemini on their phones and laptops to run their businesses.
