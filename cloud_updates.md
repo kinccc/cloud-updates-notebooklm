@@ -1,3 +1,34 @@
+# ☁️ Cloud Updates — 2026-12-21 16:40 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/)** — Fri, 18 Dec 2026 22:43:00 GMT
+  <p>AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates a...
+- **[Amazon Aurora DSQL now supports three-active multi-Region cluster peering](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/)** — Fri, 18 Dec 2026 19:32:00 GMT
+  <p><a href="https://aws.amazon.com/rds/aurora/dsql/">Amazon Aurora DSQL</a> now supports three-active multi-Region cluster peering. Each of the three ...
+- **[Amazon Aurora DSQL now supports PostgreSQL triggers](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/)** — Fri, 18 Dec 2026 19:23:00 GMT
+  <p><a href="https://aws.amazon.com/rds/aurora/dsql/">Amazon Aurora DSQL</a> now supports PostgreSQL triggers. A trigger runs a function automatically ...
+- **[Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/)** — Fri, 18 Dec 2026 18:00:00 GMT
+  <p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovClo...
+- **[Amazon EC2 G7 instances now available in additional Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/)** — Fri, 18 Dec 2026 18:00:00 GMT
+  <p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel...
+
+## Azure Updates
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** — Mon, 21 Dec 2026 14:00:00 +0000
+  <p>OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.</p>
+<p>The post <a href="https://azure.microsoft....
+
+## IBM Cloud Updates
+
+- **[How a new hypernetwork enables LLMs to get answers by voting](https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting?utm_medium=rss&utm_source=rss)** — Mon, 21 Dec 2026 13:00:00 GMT
+  The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraini...
+
+
 # ☁️ Cloud Updates — 2026-12-20 13:03 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -853,35 +884,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   <div class="block-paragraph_advanced"><p style="text-align: justify;"><span style="vertical-align: baseline;">In global maritime logistics, Marine Por...
 - **[What’s new in Managed Service for Apache Spark 4.0](https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/)** — Fri, 20 Nov 2026 17:00:00 +0000
   <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As organizations move from reactive analytics to proactive systems of...
-
-
-# ☁️ Cloud Updates — 2026-11-21 15:07 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[How Bee implemented Zero Operator Access for personal AI on AWS](https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/)** — Fri, 20 Nov 2026 18:49:05 +0000
-  Bee, an Amazon company, built a personal AI wearable with no mechanism for operators (Bee engineers, other Amazon employees, or AWS infrastructure ope...
-
-## Azure Updates
-
-- **[[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code](https://azure.microsoft.com/updates?id=581463)** — Sat, 21 Nov 2026 00:45:13 Z
-  Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, b...
-- **[[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code](https://azure.microsoft.com/updates?id=581468)** — Sat, 21 Nov 2026 00:43:13 Z
-  Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports prompt agents that use the Microsoft Copilot harness in public preview. Dev...
-- **[Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027](https://azure.microsoft.com/updates?id=579952)** — Fri, 20 Nov 2026 23:16:31 Z
-  Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly...
-- **[[In preview] Public Preview: Programmed Training in Microsoft Foundry](https://azure.microsoft.com/updates?id=581713)** — Fri, 20 Nov 2026 22:58:28 Z
-  Programmed Training, an API for building your own post-training loop over open-weight models, is available in public preview in Microsoft Foundry. Acc...
-- **[[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry](https://azure.microsoft.com/updates?id=581746)** — Fri, 20 Nov 2026 22:56:51 Z
-  Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not o...
-
-## GCP Updates
-
-- **[How Google Duplex evolved to also call businesses for you in Gemini](https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/)** — Fri, 20 Nov 2026 23:30:30 +0000
-  Generative AI
-- **[A game you cannot win unless you have a quantum computer](https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/)** — Thu, 19 Nov 2026 20:03:00 +0000
-  Quantum
