@@ -1,3 +1,50 @@
+# ☁️ Cloud Updates — 2026-12-22 14:49 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)** — Mon, 21 Dec 2026 21:20:55 +0000
+  Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored ...
+- **[Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/)** — Mon, 21 Dec 2026 19:58:28 +0000
+  Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work...
+- **[Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)** — Mon, 21 Dec 2026 19:48:44 +0000
+  SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the fu...
+- **[Introducing EFAv5: Nearly a decade of engineering on AWS Nitro](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/)** — Mon, 21 Dec 2026 19:01:49 +0000
+  EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with...
+- **[Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift](https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/)** — Mon, 21 Dec 2026 19:00:09 +0000
+  To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that ...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: Vector data type support in mssql-python](https://azure.microsoft.com/updates?id=583697)** — Mon, 21 Dec 2026 17:59:04 Z
+  mssql-python 1.20.0 adds native support for the SQL Server
+vector data type, including float32 and float16 vectors, bulk copy, and Arrow.
+Python appli...
+- **[[Launched] Generally Available: Vector data type support in tedious for Node.js](https://azure.microsoft.com/updates?id=583702)** — Mon, 21 Dec 2026 17:58:24 Z
+  The tedious driver for Node.js now supports the SQL Server
+vector data type. Applications can send vector parameters and read vector
+columns natively,...
+- **[[Launched] Generally Available: Azure Databricks Private network gateway](https://azure.microsoft.com/updates?id=583590)** — Fri, 18 Dec 2026 18:22:05 Z
+  Private network gateway for Azure Databricks is now generally
+available. It connects Azure Databricks serverless compute to resources in a
+customer's ...
+- **[[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter](https://azure.microsoft.com/updates?id=583641)** — Thu, 17 Dec 2026 19:46:21 Z
+  Announcing the GA of 'Service Tags as inbound rules'
+support for third-party (3P) customers in Azure network security perimeter. Service Tags support ...
+- **[[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS](https://azure.microsoft.com/updates?id=583435)** — Thu, 17 Dec 2026 18:17:28 Z
+  A new agent skill for GitHub Copilot, Claude Code, Codex,
+and Cursor migrates .NET applications from System.Data.SqlClient to
+Microsoft.Data.SqlClient...
+
+## GCP Updates
+
+- **[70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)** — Mon, 21 Dec 2026 16:00:00 +0000
+  Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
+
+
 # ☁️ Cloud Updates — 2026-12-21 16:40 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -851,36 +898,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Supercharging transformer residual connections](https://research.google/blog/supercharging-transformer-residual-connections/)** — Mon, 23 Nov 2026 17:21:12 +0000
   Algorithms & Theory
-
-
-# ☁️ Cloud Updates — 2026-11-22 15:04 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Meta ads is now available in AWS Quick](https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/)** — Sun, 22 Nov 2026 01:59:13 +0000
-  AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying c...
-- **[New in AWS Quick: More capable flows, an updated web experience, and agents that work together](https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/)** — Sat, 21 Nov 2026 01:06:42 +0000
-  AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flo...
-- **[Cut self-hosted LLM cost and latency with the distributed KV caching agent skill](https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/)** — Sat, 21 Nov 2026 00:14:26 +0000
-  Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference c...
-- **[Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm](https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/)** — Fri, 20 Nov 2026 23:07:03 +0000
-  Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven c...
-- **[Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/)** — Fri, 20 Nov 2026 22:35:24 +0000
-  Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters i...
-
-## GCP Updates
-
-- **[Ultimate guide for fixing your team’s API keys](https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/)** — Fri, 20 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Most Gemini prototypes start the same way. You grab an API key from <...
-- **[Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents](https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/)** — Fri, 20 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">When an Airflow pipeline fails in production, the hard part is rarely...
-- **[Frontier and Center: Why your data agents need a “wind tunnel”](https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents/)** — Fri, 20 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Imagine you're building a data agent to answer questions about an ent...
-- **[DynaPORT modernization on Google Cloud with AlloyDB for PostgreSQL and GKE](https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/)** — Fri, 20 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p style="text-align: justify;"><span style="vertical-align: baseline;">In global maritime logistics, Marine Por...
-- **[What’s new in Managed Service for Apache Spark 4.0](https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/)** — Fri, 20 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As organizations move from reactive analytics to proactive systems of...
