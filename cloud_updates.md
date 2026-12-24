@@ -1,3 +1,22 @@
+# ☁️ Cloud Updates — 2026-12-24 14:40 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Building partition-aware infrastructure as code for the AWS European Sovereign Cloud](https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/)** — Wed, 23 Dec 2026 21:49:43 +0000
+  Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post c...
+
+## GCP Updates
+
+- **[Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/)** — Wed, 23 Dec 2026 15:21:10 +0000
+  General Science
+- **[Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)** — Tue, 22 Dec 2026 15:57:40 +0000
+  Machine Intelligence
+
+
 # ☁️ Cloud Updates — 2026-12-23 14:40 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -834,48 +853,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Verifiable Social Reasoning for LLM Assistants](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/)** — Wed, 25 Nov 2026 17:10:27 +0000
   Generative AI
-
-
-# ☁️ Cloud Updates — 2026-11-24 18:40 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/)** — Tue, 24 Nov 2026 05:01:14 +0000
-  Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings...
-
-## Azure Updates
-
-- **[[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks](https://azure.microsoft.com/updates?id=582171)** — Tue, 24 Nov 2026 17:48:22 Z
-  Azure Site Recovery now supports Zone-to-Zone Disaster
-Recovery (Zonal DR) for Azure Ultra disks. Customers can protect
-performance-intensive virtual ...
-- **[[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service](https://azure.microsoft.com/updates?id=581483)** — Tue, 24 Nov 2026 16:52:07 Z
-  Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trac...
-- **[[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service](https://azure.microsoft.com/updates?id=581498)** — Tue, 24 Nov 2026 16:50:47 Z
-  In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that ...
-- **[[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ](https://azure.microsoft.com/updates?id=581303)** — Tue, 24 Nov 2026 16:49:39 Z
-  Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, s...
-- **[[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service](https://azure.microsoft.com/updates?id=581313)** — Tue, 24 Nov 2026 16:48:25 Z
-  Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A req...
-
-## GCP Updates
-
-- **[Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/)** — Tue, 24 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">For over 20 years, we have protected 4 billion users and 13 million o...
-- **[Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium](https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/)** — Tue, 24 Nov 2026 15:02:00 +0000
-  <div class="block-paragraph"><p><i>Editor’s note: Founded in 1988 in Kota, Rajasthan,</i> <a href="https://allen.in/" target="_blank"><i>ALLEN</i></a>...
-- **[Data + AI Anywhere: AlloyDB Omni integration with local models](https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/)** — Mon, 23 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Open models like Gemma 4 from Google DeepMind are a great option to k...
-- **[Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM](https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/)** — Mon, 23 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Today, we are proud to announce that Gartner has recognized Google as...
-- **[How Sinch modernized its enterprise data warehouse from Snowflake to BigQuery to power AI](https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/)** — Mon, 23 Nov 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">As the scale of global communications grows larger and larger, enterp...
-
-## IBM Cloud Updates
-
-- **[Celebrating the Genesis Mission's First Anniversary](https://research.ibm.com/blog/genesis-first-anniversary?utm_medium=rss&utm_source=rss)** — Tue, 24 Nov 2026 05:00:00 GMT
-  One year after the launch of the Genesis Mission, IBM and its partners are advancing quantum-centric supercomputing for science, energy, and discovery...
