@@ -1,3 +1,30 @@
+# ☁️ Cloud Updates — 2026-12-25 14:32 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)** — Thu, 24 Dec 2026 01:38:04 +0000
+  Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model ...
+- **[How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)** — Wed, 23 Dec 2026 23:54:25 +0000
+  HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now...
+- **[Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)** — Wed, 23 Dec 2026 21:52:19 +0000
+  A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, includi...
+- **[Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)** — Wed, 23 Dec 2026 16:21:50 +0000
+  BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. ...
+- **[Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)** — Tue, 22 Dec 2026 23:26:22 +0000
+  Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Be...
+
+## GCP Updates
+
+- **[What’s new in AI infrastructure and orchestration in December](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/)** — Mon, 21 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In the final weeks of the year, the pace of Google Cloud’s AI infrast...
+- **[Cloud CISO Perspectives: 3 cloud security lessons from 2026](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/)** — Mon, 21 Dec 2026 17:00:00 +0000
+  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Welcome to the second Cloud CISO Perspectives for December 2026. Toda...
+
+
 # ☁️ Cloud Updates — 2026-12-24 14:40 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -836,20 +863,3 @@ customers to distribute traffic across mul...
 - **[Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027](https://azure.microsoft.com/updates?id=568586)** — Wed, 25 Nov 2026 21:53:30 Z
   Support for Java 8, 11 and 17 on Azure Functions is ending on September
 1, 2027. Your apps that are hosted on Azure Functions will continue to run, bu...
-
-
-# ☁️ Cloud Updates — 2026-11-25 17:49 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Announcing the New AWS Reimagine Report on AI](https://aws.amazon.com/blogs/enterprise-strategy/announcing-the-new-aws-reimagine-report-on-ai/)** — Thu, 24 Sep 2026 04:19:10 +0000
-  Two questions come up in almost every conversation we have with executives. The first is: What are other organizations doing to make AI work? The seco...
-
-## GCP Updates
-
-- **[Verifiable Social Reasoning for LLM Assistants](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/)** — Wed, 25 Nov 2026 17:10:27 +0000
-  Generative AI
