@@ -1,3 +1,15 @@
+# ☁️ Cloud Updates — 2026-12-26 13:58 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Announcing the New AWS Reimagine Report on AI](https://aws.amazon.com/blogs/enterprise-strategy/announcing-the-new-aws-reimagine-report-on-ai/)** — Thu, 24 Sep 2026 04:19:10 +0000
+  Two questions come up in almost every conversation we have with executives. The first is: What are other organizations doing to make AI work? The seco...
+
+
 # ☁️ Cloud Updates — 2026-12-25 14:32 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -833,33 +845,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/)** — Thu, 26 Nov 2026 17:00:00 GMT
   <p><a href="https://aws.amazon.com/rds/postgresql/" rel="noopener noreferrer" target="_blank">Amazon Relational Database Service (RDS) for PostgreSQL<...
-
-
-# ☁️ Cloud Updates — 2026-11-26 17:33 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions](https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/)** — Wed, 25 Nov 2026 20:00:00 GMT
-  <p>Today, AWS announces a developer preview of a new extension for orchestrating <a href="https://aws.amazon.com/lambda/lambda-microvms/">Lambda Micro...
-- **[Amazon CloudWatch Omni now integrates with PagerDuty](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/)** — Wed, 25 Nov 2026 20:00:00 GMT
-  <p>Amazon CloudWatch Omni alerts can now automatically create PagerDuty incidents, so notifications flow directly into your existing incident manageme...
-- **[Amazon EC2 M8g instances are now available in Israel (Tel Aviv)](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m8g-instances-telaviv-region/)** — Wed, 25 Nov 2026 17:15:00 GMT
-  <p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M8g instances are available in the Israel (Tel Aviv) region. These instances are powered ...
-- **[Amazon EC2 M9gd instances are now available in Asia Pacific (Seoul)](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/)** — Wed, 25 Nov 2026 17:10:00 GMT
-  <p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances are available in the Asia Pacific (Seoul) region. These instances are powe...
-- **[Amazon EC2 C9gd instances now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9gd-instances-additional-regions/)** — Wed, 25 Nov 2026 16:49:00 GMT
-  <p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are available in the Europe (Ireland, Spain) regions. These instances are ...
-
-## Azure Updates
-
-- **[[In preview] Public Preview: ECMP Nexthop](https://azure.microsoft.com/updates?id=582326)** — Wed, 25 Nov 2026 23:14:20 Z
-  Equal-Cost Multi-Path (ECMP)
-routing for Azure Virtual Network is now available in public preview, enabling
-customers to distribute traffic across mul...
-- **[Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027](https://azure.microsoft.com/updates?id=568586)** — Wed, 25 Nov 2026 21:53:30 Z
-  Support for Java 8, 11 and 17 on Azure Functions is ending on September
-1, 2027. Your apps that are hosted on Azure Functions will continue to run, bu...
