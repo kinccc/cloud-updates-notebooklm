@@ -1,3 +1,23 @@
+# ☁️ Cloud Updates — 2026-12-27 14:15 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/)** — Thu, 24 Dec 2026 18:09:00 GMT
+  <p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD ...
+- **[Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/)** — Thu, 24 Dec 2026 08:30:00 GMT
+  <p><a href="https://aws.amazon.com/rds/sqlserver/" target="_blank">Amazon Relational Database Service (Amazon RDS) for SQL Server</a> now supports the...
+- **[Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/)** — Wed, 23 Dec 2026 22:23:00 GMT
+  <p><a href="https://aws.amazon.com/ecs/">Amazon Elastic Container Service (Amazon ECS)</a> Service Connect now supports Federal Information Processing...
+- **[Upgrade Bring Your Own License (BYOL) WorkSpaces in place](https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/)** — Wed, 23 Dec 2026 20:37:00 GMT
+  <p>AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in p...
+- **[New AWS experience now places builders in four additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/)** — Wed, 23 Dec 2026 18:11:00 GMT
+  <p>The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai...
+
+
 # ☁️ Cloud Updates — 2026-12-26 13:58 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -833,15 +853,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[You CAN Manage, Forecast, and Evaluate AI Costs](https://aws.amazon.com/blogs/enterprise-strategy/you-can-manage-forecast-and-evaluate-ai-costs/)** — Thu, 25 Jun 2026 21:10:07 +0000
   As a former CFO, I view AI from a financial perspective, not a technological one. How can you control AI costs? How do you know your company is gettin...
-
-
-# ☁️ Cloud Updates — 2026-11-27 17:15 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/)** — Thu, 26 Nov 2026 17:00:00 GMT
-  <p><a href="https://aws.amazon.com/rds/postgresql/" rel="noopener noreferrer" target="_blank">Amazon Relational Database Service (RDS) for PostgreSQL<...
