@@ -1,3 +1,22 @@
+# ☁️ Cloud Updates — 2026-12-28 17:30 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)** — Mon, 28 Dec 2026 17:08:11 +0000
+  Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stat...
+- **[Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/)** — Mon, 28 Dec 2026 16:30:45 +0000
+  Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble wh...
+
+## GCP Updates
+
+- **[Celebrating our Google Intelligent Endpoints Champions and Partners](https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/)** — Mon, 28 Dec 2026 08:00:00 +0000
+  <div class="block-paragraph"><p>Organizations around the world are redefining modern work, security, and productivity with <a href="https://chromeente...
+
+
 # ☁️ Cloud Updates — 2026-12-27 14:15 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -841,15 +860,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
   <p>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that ...
 - **[Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available)** — Fri, 27 Nov 2026 19:00:00 GMT
   <p><a href="https://aws.amazon.com/neptune/">Amazon Neptune</a> now supports Neptune Graph Sessions, a compute mode designed for agents that scales me...
-
-
-# ☁️ Cloud Updates — 2026-11-28 15:58 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[You CAN Manage, Forecast, and Evaluate AI Costs](https://aws.amazon.com/blogs/enterprise-strategy/you-can-manage-forecast-and-evaluate-ai-costs/)** — Thu, 25 Jun 2026 21:10:07 +0000
-  As a former CFO, I view AI from a financial perspective, not a technological one. How can you control AI costs? How do you know your company is gettin...
