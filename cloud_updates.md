@@ -1,3 +1,22 @@
+# ☁️ Cloud Updates — 2026-12-29 15:38 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[You CAN Manage, Forecast, and Evaluate AI Costs](https://aws.amazon.com/blogs/enterprise-strategy/you-can-manage-forecast-and-evaluate-ai-costs/)** — Thu, 25 Jun 2026 21:10:07 +0000
+  As a former CFO, I view AI from a financial perspective, not a technological one. How can you control AI costs? How do you know your company is gettin...
+
+## Azure Updates
+
+- **[[Launched] Generally Available: IPv6 support for Application Gateway WAF](https://azure.microsoft.com/updates?id=573861)** — Mon, 05 Oct 2026 17:41:41 Z
+  Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic ...
+- **[[In preview] Public Preview: One click upgrade to Hyperscale](https://azure.microsoft.com/updates?id=583246)** — Mon, 28 Dec 2026 16:59:02 Z
+  The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to moderniz...
+
+
 # ☁️ Cloud Updates — 2026-12-28 17:30 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -844,19 +863,3 @@ Automatically generated from AWS, Azure, and GCP feeds.
 
 - **[New Granite models help agents put documents to work](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 15:00:00 GMT
   Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page...
-
-
-# ☁️ Cloud Updates — 2026-11-29 16:01 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters](https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/)** — Fri, 27 Nov 2026 22:30:00 GMT
-  <p>Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an Influx...
-- **[Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/)** — Fri, 27 Nov 2026 21:03:00 GMT
-  <p>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that ...
-- **[Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available)** — Fri, 27 Nov 2026 19:00:00 GMT
-  <p><a href="https://aws.amazon.com/neptune/">Amazon Neptune</a> now supports Neptune Graph Sessions, a compute mode designed for agents that scales me...
