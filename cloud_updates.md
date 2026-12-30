@@ -1,3 +1,19 @@
+# ☁️ Cloud Updates — 2026-12-30 14:54 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)** — Tue, 29 Dec 2026 16:52:04 +0000
+  When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of ...
+- **[No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)** — Tue, 29 Dec 2026 16:50:05 +0000
+  Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-l...
+- **[How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/)** — Mon, 28 Dec 2026 18:05:17 +0000
+  How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly...
+
+
 # ☁️ Cloud Updates — 2026-12-29 15:38 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -835,31 +851,3 @@ can publish dedicated IPv6 endpoints for your storage accounts, so
 - **[What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss)** — Tue, 01 Dec 2026 06:00:00 GMT
   New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.
 - **[Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 23:00:00 GMT
-  
-
-
-# ☁️ Cloud Updates — 2026-11-30 19:58 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)** — Mon, 30 Nov 2026 18:55:54 +0000
-  In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMake...
-
-## Azure Updates
-
-- **[Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)** — Mon, 30 Nov 2026 17:00:54 +0000
-  <p>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A contro...
-
-## GCP Updates
-
-- **[Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/)** — Mon, 30 Nov 2026 19:25:53 +0000
-  Climate & Sustainability
-
-## IBM Cloud Updates
-
-- **[New Granite models help agents put documents to work](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 15:00:00 GMT
-  Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page...
