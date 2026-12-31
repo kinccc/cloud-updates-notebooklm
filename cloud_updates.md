@@ -1,3 +1,24 @@
+# ☁️ Cloud Updates — 2026-12-31 15:05 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Best practices for Well-Architected optimization with AWS Ops Agent – Part 3](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/)** — Wed, 30 Dec 2026 18:16:58 +0000
+  In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fi...
+- **[Best practices for Well-Architected optimization with AWS Ops Agent – Part 2](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/)** — Wed, 30 Dec 2026 18:16:43 +0000
+  Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Ar...
+- **[Best practices for Well-Architected optimization with AWS Ops Agent – Part 1](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/)** — Wed, 30 Dec 2026 18:16:26 +0000
+  Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recomm...
+
+## Azure Updates
+
+- **[Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)** — Mon, 30 Nov 2026 17:00:54 +0000
+  <p>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A contro...
+
+
 # ☁️ Cloud Updates — 2026-12-30 14:54 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
