@@ -1,3 +1,23 @@
+# ☁️ Cloud Updates — 2027-01-01 15:38 UTC
+Automatically generated from AWS, Azure, and GCP feeds.
+---
+> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
+
+---
+## AWS Updates
+
+- **[Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)** — Thu, 31 Dec 2026 17:56:15 +0000
+  Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-...
+- **[Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)** — Wed, 30 Dec 2026 23:30:18 +0000
+  Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving co...
+- **[How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)** — Wed, 30 Dec 2026 19:26:23 +0000
+  Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query ...
+- **[Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)** — Wed, 30 Dec 2026 16:32:47 +0000
+  Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour ...
+- **[From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)** — Wed, 30 Dec 2026 16:30:52 +0000
+  Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing...
+
+
 # ☁️ Cloud Updates — 2026-12-31 15:05 UTC
 Automatically generated from AWS, Azure, and GCP feeds.
 ---
@@ -825,50 +845,3 @@ preview, enabling customers to share provisioned network bandwi...
   The next generation of semiconductor lithography has reached a major milestone in Albany.
 - **[Writing quantum code with generative AI](https://research.ibm.com/blog/ai-for-quantum-code?utm_medium=rss&utm_source=rss)** — Wed, 02 Dec 2026 05:00:00 GMT
   How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.
-
-
-# ☁️ Cloud Updates — 2026-12-02 04:01 UTC
-Automatically generated from AWS, Azure, and GCP feeds.
----
-> ⚠️ AI Digest unavailable: All models hit quota limits. Please check raw updates below.
-
----
-## AWS Updates
-
-- **[Experience, Exploration, Execution: The Three Channels Reshaping Retail](https://aws.amazon.com/blogs/enterprise-strategy/experience-exploration-execution-the-three-channels-reshaping-retail/)** — Thu, 28 May 2026 21:57:36 +0000
-  Your next million customers might never walk into a store, never scroll a product page, and never click “Add to Cart.” They are AI agents, software th...
-
-## Azure Updates
-
-- **[[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central](https://azure.microsoft.com/updates?id=582081)** — Tue, 01 Dec 2026 17:26:20 Z
-  Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-count...
-- **[[In preview] Public Preview: PITR Immutability](https://azure.microsoft.com/updates?id=582185)** — Mon, 30 Nov 2026 22:16:45 Z
-  PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modifie...
-- **[[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale](https://azure.microsoft.com/updates?id=582195)** — Mon, 30 Nov 2026 21:03:47 Z
-  Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migratio...
-- **[[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL](https://azure.microsoft.com/updates?id=582067)** — Mon, 30 Nov 2026 19:59:11 Z
-  Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for t...
-- **[[In preview] Public Preview: IPv6 support for Azure Storage](https://azure.microsoft.com/updates?id=582247)** — Mon, 30 Nov 2026 19:57:41 Z
-  Azure
-Storage now supports IPv6 in public preview in all public Azure regions. You
-can publish dedicated IPv6 endpoints for your storage accounts, so
-...
-
-## GCP Updates
-
-- **[Google Cloud Next 2027 registration is officially open](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/)** — Tue, 01 Dec 2026 18:30:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Google Cloud Next is heading back to Mandalay Bay Convention Center o...
-- **[Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/)** — Tue, 01 Dec 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">You can now build an end-to-end retrieval-augmented generation and do...
-- **[From borderless data to borderless context: context engineering for cross-cloud agents](https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/)** — Tue, 01 Dec 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">In our previous post, </span><a href="https://cloud.google.com/blog/p...
-- **[Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/)** — Tue, 01 Dec 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">Since we </span><a href="https://cloud.google.com/blog/products/data-...
-- **[Customers cite 319% ROI with Gemini in Google Security Operations](https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/)** — Tue, 01 Dec 2026 17:00:00 +0000
-  <div class="block-paragraph_advanced"><p><span style="vertical-align: baseline;">The most time-consuming part of a security investigation usually happ...
-
-## IBM Cloud Updates
-
-- **[What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss)** — Tue, 01 Dec 2026 06:00:00 GMT
-  New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.
-- **[Ponder This Challenge - December 2026 - Big Fish](https://research.ibm.com/blog/ponder-this-december-2026?utm_medium=rss&utm_source=rss)** — Mon, 30 Nov 2026 23:00:00 GMT
